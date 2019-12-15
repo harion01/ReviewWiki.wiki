@@ -3,17 +3,19 @@
 
 # Architecture
 
-
 # JDBC components
-
 
 # SQL
 
+# Driver types
 
-# JDBC Driver
+# Connections
 
+# Statements
 
-# 
+# Result set
+
+# Transactions
 
 
 
