@@ -4,3 +4,12 @@ Execute code with parallel way. JVM keep track each thread by giving each thread
 Java accomplishes multithreading through java.lang.Thread class. Each Thread object describes a single thread of execution. The execution occurs in Thread's run() method. There is no executable code in default run() method, thus developer must implement execution logic by extending thread class or implementing runnable interface.
 
 (Implementing runnable is recommanded. https://www.geeksforgeeks.org/implement-runnable-vs-extend-thread-in-java/)
+check sample code : ReviewWiki/src/main/java/Thread/threadTestRunner.extendVsimpelments()
+
+# Thread constructors
+
+Thread has multiple constructors.
+### Thread()
+
+
+Thread
