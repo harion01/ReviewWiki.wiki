@@ -10,6 +10,19 @@ check sample code : ReviewWiki/src/main/java/Thread/threadTestRunner.extendVsimp
 
 Thread has multiple constructors.
 ### Thread()
+create thread object with default name
+### Thread(String name) 
+create thread with specific name
+### Thread(Runnable target)
+Identify objects outside thread that provide run() methods.
+### Thread(ThreadGroup group, Runnable target, String name)
+You can handle multiple thread with threadgroup. 
+### Thread(ThreadGroup group, Runnable target, String name, long stackSize)
+You can also specify the size of method-call stack.
+
+# Starting thread
 
 
-Thread
+
+# Canceling thread
+
