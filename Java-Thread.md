@@ -14,7 +14,9 @@ While thread is working, the operation of JVM is as follows :
 
 # Java system thread
 There are several system threads run in addition to the main thread, which is created as part of invoking "public static void main(String args[])". These threads are created by the main thread.
-* 
+
+* VM thread
+ 
 
 
 
