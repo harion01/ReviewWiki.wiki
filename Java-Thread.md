@@ -12,6 +12,10 @@ While thread is working, the operation of JVM is as follows :
 * When the run() method returns, uncaught exceptions are handled.
 * The thread terminates all resources for both the native and Java thread are released.
 
+# Java system thread
+There are several system threads run in addition to the main thread, which is created as part of invoking "public static void main(String args[])". These threads are created by the main thread.
+* 
+
 
 
 # Thread constructors
