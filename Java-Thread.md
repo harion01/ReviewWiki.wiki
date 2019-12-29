@@ -12,6 +12,8 @@ While thread is working, the operation of JVM is as follows :
 * When the run() method returns, uncaught exceptions are handled.
 * The thread terminates all resources for both the native and Java thread are released.
 
+
+
 # Thread constructors
 
 Thread has multiple constructors.
