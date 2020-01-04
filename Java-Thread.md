@@ -40,3 +40,9 @@ You can also specify the size of method-call stack.
 
 # Canceling thread
 
+
+
+
+
+### References
+- JVM internal : http://blog.jamesdbloom.com/JVMInternals.html#jvm_system_threads
