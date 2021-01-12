@@ -1,4 +1,5 @@
-# Java Fundamentals
+# D1
+## Java Fundamentals
 - Summary wiki of geek for geeks
 reference : https://www.geeksforgeeks.org/java/
 
@@ -8,7 +9,7 @@ reference : https://www.geeksforgeeks.org/java/
   ex) There is no pointer in Java (free from bad memory address access)
       Non-primitives are always references in Java (Cannot pass large objects to methods) 
 
-## Java Virtual Machine
+###  Java Virtual Machine
 Java runs on the top of Java Virtual Machine(JVM). 
 
 
