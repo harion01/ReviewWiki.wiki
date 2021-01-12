@@ -16,3 +16,27 @@ Java runs on the top of Java Virtual Machine(JVM).
 ### JVM class loader
 JVM Classloader
 .java -> comepile -> .class  (or ,jar with zipping ) 
+
+### Class and Object
+Java determine every thing as "object" 
+Object is made by class.
+Class can have state and method.
+Object made by class have same state and method of class.
+
+### Variable
+local - variable inside of {} -> only available in {}
+parameter - parameter of method -> based on type of parameter.
+instance - outside of method, inside of class -> available in object
+class - outside of method, inside of class. use static keyword -> defined when class called. end at Java end.
+
+### Operator
+skip
+
+### Condition and loop
+skip
+
+### Array
+skip
+
+-- 첫날. 책을 기준으로 진도를 쭉 뺏다. 1시간 공부 함.
+
