@@ -50,3 +50,16 @@ PC registers : 현재 스레드의 실행 메모리 주소 정보가 저장된�
 Native method stacks : 모든 thread에는 native method정보가 포함된 독립적인 native stack 영역이 할당된다.
 
 <img src = "https://user-images.githubusercontent.com/9984967/104806865-dffb0d00-581d-11eb-915f-fa5a8f997551.jpg" width="500px" height="250px">
+
+## Execution Engine
+Execution engine은 .class 바이트 코드를 실행한다. 한줄씩 바이트 코드를 읽고, 각 메모리 영역의 정보를 이용하여 실행한다. 
+
+- Interpreter : 바이트코드를 한줄씩 읽고 수행한다. 한 메소드가 여러번 호출되면, 매번 읽는 과정이 반복된다.
+
+- Just-In-Time compiler (JIT) : interpreter의 효율성을 향상시킨다. 모든 바이트코드를 읽어서 네이티브 코드로 변환 해주며, 이를 이용해서 메소드가 반복 호출 될 때, JIT이 native code를 제공해줘서 interpre가 byte코드를 읽는 과정을 재 수행하지 않도록 한다. 
+
+- Garbage Collector : 참조되지 않은 object를 제거한다. 
+
+## Java Native Interface (JNI)
+Java에서 C,C++같은 native method를 사용하기 위한 인터페이스이다. JVM에서 C/C++ 라이브러리를 호출 가능하게 한다.
+
