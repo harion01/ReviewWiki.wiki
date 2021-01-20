@@ -1,5 +1,4 @@
-# D1
-## Java Fundamentals
+# Java Fundamentals
 - Summary wiki of geek for geeks
 reference : https://www.geeksforgeeks.org/java/
 
@@ -37,9 +36,3 @@ skip
 
 ### Array
 skip
-
--- 첫날. 책을 기준으로 진도를 쭉 뺏다. 1시간 공부 함.
-
-#D2
-
--- 둘째날. 몇일 안하다가 다시 시작함. 3시간 공부. JVM 심화
