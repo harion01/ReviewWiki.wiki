@@ -113,3 +113,20 @@ method overriding
 다형성 (Polymorphism)
 
 > 형 변환을 하더라도, 실제 호출은 원본 객체의 메소드가 변수를 호출한다.
+
+### Object class
+
+> 모든 자바 클래스의 부모 클래스. 모든 클래스는 Object의 메소드를 사용 할 수 있다.
+
+toString 
+
+> 변수의 정보를 출력한다. DTO(Data Transfer Object)클래스는 Overriding 해서 구현하면 편함.
+
+equal
+
+> 객체의 정보를 비교한다. DTO에서 Overriding 하면 서로 내부 변수를 비교한다. (IDE 자동생성으로 구현 할 경우)
+
+hashcode
+
+> 객체 고유값을 나타낸다. equal 자동생성 시 IDE에서 추가로 자동 생성해준다 (Java 규약)
+
