@@ -130,3 +130,33 @@ hashcode
 
 > 객체 고유값을 나타낸다. equal 자동생성 시 IDE에서 추가로 자동 생성해준다 (Java 규약)
 
+
+### Interface와 Abstract
+
+
+> 설계 시 선언하면 개발 시 구현에만 집중 가능
+> 개발자의 역량에 따라 다른 메소드 이름 생성 및 변수 선언하는 현상을 줄일 수 있다.
+
+Interface
+
+> 메소드의 선언만 존재함 내용은 interface를 implement한 class에서 구현
+> Interface를 implement한 class는 반드시 interface에 선언한 모든 method를 구현해야 함 (안하면 컴파일 에러)
+> 하위 class개발 가이드 용도로 사용됨
+> Interface 로 생성한 참조 변수에 interface를 implement한 class들을 할당해서 사용 가능하다. 이경우 상속과 동일하게 실제 할당된 객체의 메소드를 사용하게된다.
+
+abstract 
+
+> abstract 클래스에는 abstract 메소드가 0개 이상 존재해야 한다.
+> abstract로 선언된 method가 있다면, 해당 클래스는 반드시 abstract여야 한다.
+
+final
+
+> 클래스에 사용 : 접근제어자와 class 예약어 사이에 추가. 클래스가 상속 불가능해짐.
+> 메소드에 사용 : 접근제어자와 반환 타입 사이에 추가. 메소드의 override가 불가능해짐.
+> 변수에 사용 : 변수 타입 앞에 추가. 변수에 최조 할당한 값을 바꿀 수 없게 된다.
+> 참조 변수에 사용 : 변수 타입 앞에 추가. 참조 객체의 주소값을 바꿀 수 없다. 참조 객체 내부의 변수등은 final 선언이 없는경우 보통과 동일하게 사용가능.
+
+enum
+
+> 열거형 클래스. 상수들을 순서대로 나열해놓는다.
+> enum의 부모는 java.lang.enum으로 고정된다.
