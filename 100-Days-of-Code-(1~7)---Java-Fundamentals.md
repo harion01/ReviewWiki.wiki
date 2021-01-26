@@ -160,3 +160,44 @@ enum
 
 > 열거형 클래스. 상수들을 순서대로 나열해놓는다.
 > enum의 부모는 java.lang.enum으로 고정된다.
+
+## 예외처리
+
+### try - catch
+
+> try 블록 내부에서 발생한 exception을 catch 블록에서 처리한다.
+> finally 블록을 추가해서, exception의 발생 여부와 별개로 항상 해당 블록을 실행 할 수 있다.
+> 여러개의 catch 블록을 선언해서, 특정한 exception이 발생 했을 때 조건에 맞는 catch 블록을 실행 할 수 있다.
+
+error type 에러
+
+> 프로그램 외부에서 발생한 예외. 프로세스에 영향을 줘서 프로그램에 영향을 준다.
+
+runtime exception 
+
+> 컴파일 시점에는 에러를 체크 할 수 없다. 
+
+checked exception 
+
+> error, runtime exception이 아닌 모든 예외
+
+### Throwable
+
+> 모든 예외클래스의 부모 클래스. 모든 exception, error는 Throwable의 메소드를 사용 할 수 있다.
+
+getMessage()
+
+> 예외 메세지를 String으로 리턴
+
+toString()
+
+> 예외 메세지 및 클래스 이름을 리턴
+
+pritnStackTrace()
+
+> console에 메소드들의 호출 관계(스택 트레이스)를 출력
+
+throw
+
+> 메소드 선언 시 throws 예약어를 선언하면, 해당 메소드는 선언된 예외 발생 시 자신을 호출한 메소드로 예외를 전달한다.
+
