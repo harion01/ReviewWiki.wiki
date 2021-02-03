@@ -68,3 +68,51 @@ public static void main(String args[]){
 
 ###D2
 
+Problem:
+https://www.hackerrank.com/challenges/two-strings/problem?h_l=interview&playlist_slugs%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D=dictionaries-hashmaps
+
+Solve :
+
+public String isSharedSubstringExist(Stirng a, String b){
+	Array<String> charArrA = a.toArray();
+	Array<String> charArrB = b.toArray();
+	
+	for(char src : charArrA){
+		for(char trg : charArrB){
+			if(src.equal(trg)){
+				return "YES";
+			}
+		}
+	}
+	
+	return "NO";
+}
+
+-> big(O) = n^2 
+
+
+
+public String isSharedSubstringExist(Stirng a, String b){
+	Array<String> charArrA = a.toArray();
+	Array<String> charArrB = b.toArray();
+	
+	HashSet<String> setA = new HashSet<String>();
+	HashSet<String> setB = new HashSet<String>();
+	
+	for(char src : charArrA){
+		setA.add(src);
+	}
+	
+	for(char trg : charArrB){
+		setB.add(trg);
+	}
+	
+	for(char src: setA.values()){
+		if(setB.contains(src)){
+			return "YES"
+		}
+	}
+	
+	return "NO";
+}
+-> big(O) = nlogn
