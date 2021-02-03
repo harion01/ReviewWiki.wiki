@@ -15,7 +15,7 @@ Solve:
 
 3. check maximum value
 
-=====================
+
 {
 Array< Array<Integer>> input;
 		x			y
