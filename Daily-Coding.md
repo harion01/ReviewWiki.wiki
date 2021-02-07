@@ -41,6 +41,7 @@ Prob
 	
 3. if we can buy onother cheapest toy, buy it again
 	> loop
+~~~
 	Array<Integer> toyPrices = new Array<>();
 	int money = 7;
 	
@@ -63,3 +64,4 @@ Prob
 	Big O = logN
 	
 	Merge Sort / quick sort 
+~~~
