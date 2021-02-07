@@ -19,8 +19,10 @@ git 레포에 코드 등록하는 방식으로 변경함.
 
 ###D4
 
-Prob
+Prob : 
 
+https://www.hackerrank.com/challenges/mark-and-toys/problem?h_l=interview&playlist_slugs%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D=sorting
+~~~
 - maximize the number of toys he buys with this money. 
 - determine the maximum number of gifts he can buy.
 - Note :  Each toy can be purchased only once.
@@ -41,6 +43,7 @@ Prob
 	
 3. if we can buy onother cheapest toy, buy it again
 	> loop
+~~~
 ~~~
 Array<Integer> toyPrices = new Array<>();
 int money = 7;
