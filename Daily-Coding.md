@@ -41,26 +41,25 @@ Prob
 	
 3. if we can buy onother cheapest toy, buy it again
 	> loop
-{{	
-Array<Integer> toyPrices = new Array<>();
-int money = 7;
-
-public int maximumToyNum(Array<Integer> toyPrices, int money){
-	int count = 0;
-	Array<integer> sortedPrices = Collections.sort(toyPrices);
-
-	for(int cheapestPrice : sortedPrices){
-		if(money > cheapestPrice){
-			money = money - cheapestPrice;
-			count++;
-		}else {
-			break;
+	Array<Integer> toyPrices = new Array<>();
+	int money = 7;
+	
+	public int maximumToyNum(Array<Integer> toyPrices, int money){
+		int count = 0;
+		Array<integer> sortedPrices = Collections.sort(toyPrices);
+	
+		for(int cheapestPrice : sortedPrices){
+			if(money > cheapestPrice){
+				money = money - cheapestPrice;
+				count++;
+			}else {
+				break;
+			}
 		}
+	
+		return count;
 	}
-	return count;
-}
-
-Big O = logN
-
-Merge Sort / quick sort 
-}}
+	
+	Big O = logN
+	
+	Merge Sort / quick sort 
