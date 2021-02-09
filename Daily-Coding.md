@@ -68,3 +68,72 @@ Big O = logN
 
 Merge Sort / quick sort 
 ~~~
+
+###D5
+Prob : https://www.hackerrank.com/challenges/minimum-swaps-2/problem?h_l=interview&playlist_slugs%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D=arrays
+
+Solv : 
+~~~
+Integer array.
+- Swap 2 elements
+- Find minimum number of swap
+- sort ascending order
+
+
+swap - sort -> bubble sort
+	> swap  higher value with lower value 
+	> loop
+	
+swap - higher value with unsorted lowe value.
+
+- check asecending order
+	> if order is mismatch, pick firstone (swap source)
+	> find swap target
+		> unsorted values
+			> pick smallest one
+			> swap
+			
+	> loop
+		> if value is swapped. check current value again.
+- end if order complete
+~~~
+~~~
+public int calcSwapCount(Array<Integer> list){
+	int count = 0;
+	int fisrtVal, secondVal = 0;
+	for(int idx = 1; idx < list.length ; idx++){
+		secondVal = list.get(idx);
+		firstVal = list.get(idx-1);
+		
+		if(firstVal > secondVal ){
+			int targetIdx = findSwapTargetIdx(list, sourceIdx);
+			swap(list, idx, targetIdx);
+			count++;
+			idx--;
+		}else {
+			continue;
+		}
+	}
+}
+
+
+public int findSwapTargetIdx(Array<Integer> list, int sourceIdx){
+	int fisrtVal, secondVal = 0;
+	int minValue = list.get(sourceIdx+1);
+	int minidx = sourceIdx;
+	for(int idx = sourceIdx+1; idx < list.length; idx++){
+		secondVal = list.get(idx);
+		firstVal = list.get(idx-1);
+		if(firstVal > secondVal ){
+			if(minValue < secondVal){
+				minValue = secondVal;
+				minidx = idx;
+			}
+		}else{
+			continue;
+		}
+	}
+	return minidx;
+}
+~~~	
+
