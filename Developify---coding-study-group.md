@@ -14,7 +14,9 @@ boolean checkExist(Array<Integer> list, int target){
 }
 ~~~
 
-2. The returned value should be an array in the following format: [secondHighest, highest]   The order of the numbers passed in could be any order.   Do not use the build in sort() method! (Optional)
+2. The returned value should be an array in the following format: [secondHighest, highest]   
+The order of the numbers passed in could be any order.  
+Do not use the build in sort() method! (Optional)
 Examples: console.log(twoHighest([1, 2, 10, 8])); // [8, 10] console.log(twoHighest([6, 1, 9, 10, 4])); // [9,10] console.log(twoHighest([4, 25, 3, 20, 19, 5])); // [20,25] console.log(twoHighest([1, 2, 2])) // [2, 2];
 
 3. https://leetcode.com/problems/search-insert-position/ 
