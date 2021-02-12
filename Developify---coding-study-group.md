@@ -5,6 +5,12 @@
 
 Examples: includes([1, 2, 3, 4], 4) // true includes([1, 2, 3, 4], 14) // false includes([], 14) // false    
 ~~~
+1. check value is in array
+ > loop array
+ > check value
+
+~~~
+~~~
 boolean checkExist(Array<Integer> list, int target){
 	for(int check : list){
 		if(check == target)
@@ -19,6 +25,20 @@ The order of the numbers passed in could be any order.
 Do not use the build in sort() method! (Optional)
 Examples: console.log(twoHighest([1, 2, 10, 8])); // [8, 10] console.log(twoHighest([6, 1, 9, 10, 4])); // [9,10] console.log(twoHighest([4, 25, 3, 20, 19, 5])); // [20,25] console.log(twoHighest([1, 2, 2])) // [2, 2];
 
+~~~
+1. sort array desc
+2. return second, first value
+~~~
+~~~
+public Array<Integer> findTwoHigh(Array<Integer> list){
+	Array<Integer> result = new Array<Integer>();
+	Collections.sort(list, DESC);
+	result.add(list.get(0));
+	result.add(list.get(1));
+	
+	return result;
+}
+~~~
 3. https://leetcode.com/problems/search-insert-position/ 
 
 4. https://leetcode.com/problems/reverse-words-in-a-string-iii/ 
