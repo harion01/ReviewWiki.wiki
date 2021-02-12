@@ -40,6 +40,23 @@ public Array<Integer> findTwoHigh(Array<Integer> list){
 }
 ~~~
 3. https://leetcode.com/problems/search-insert-position/ 
+Given a sorted array of distinct integers and a target value, 
+return the index if the target is found.
+If not, return the index where it would be if it were inserted in order.
+~~~
+1. input : sorted array. target value
+2. return found target index
+3. return position where it should be
+
+1) loop array
+2) compare current and target value
+  > target > cur -> loop
+     >>> check largest case. return current idx+1
+  > else -> return current idx
+
+
+3) to reduce time complex, loop should be some searching algorithm
+~~~
 
 4. https://leetcode.com/problems/reverse-words-in-a-string-iii/ 
 
