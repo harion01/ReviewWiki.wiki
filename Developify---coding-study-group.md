@@ -51,9 +51,9 @@ If not, return the index where it would be if it were inserted in order.
 
 1) loop array
 2) compare current and target value
-  > target > cur -> loop
+   target > cur -> loop
      >>> check largest case. return current idx+1
-  > else -> return current idx
+   else -> return current idx
 
 
 3) to reduce time complex, loop should be some searching algorithm
