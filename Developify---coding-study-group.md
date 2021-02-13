@@ -74,5 +74,5 @@ Given a string, you need to reverse the order of characters in each word within 
 1. pick one item in list
 	> remove selected one.
 	> pick other one in list
-	>loop untill there is no item in list
+	>loop until there is no item in list
 ~~~
