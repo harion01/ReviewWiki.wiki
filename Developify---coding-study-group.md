@@ -70,3 +70,9 @@ Given a string, you need to reverse the order of characters in each word within 
 ~~~
 
 5. https://leetcode.com/problems/permutations/ (medium)
+~~~
+1. pick one item in list
+	> remove selected one.
+	> pick other one in list
+	>loop untill there is no item in list
+~~~
