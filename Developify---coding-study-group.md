@@ -73,8 +73,14 @@ Given a string, you need to reverse the order of characters in each word within 
 
 Given an array nums of distinct integers, return all the possible permutations. You can return the answer in any order.
 ~~~
-1. pick one item in list
+1. pick fisrt item in list
 	> remove selected one.
-	> pick other one in list
-	>loop until there is no item in list
+
+	2. pick other item in remain list	
+		> remove selected one.
+	
+		3.	recursive 2 until there is no item
+	
+4. pick next itme in list
+	> loop 
 ~~~
