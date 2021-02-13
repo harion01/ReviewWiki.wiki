@@ -70,6 +70,8 @@ Given a string, you need to reverse the order of characters in each word within 
 ~~~
 
 5. https://leetcode.com/problems/permutations/ (medium)
+
+Given an array nums of distinct integers, return all the possible permutations. You can return the answer in any order.
 ~~~
 1. pick one item in list
 	> remove selected one.
