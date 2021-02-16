@@ -84,3 +84,22 @@ Given an array nums of distinct integers, return all the possible permutations. 
 4. pick next itme in list
 	> loop 
 ~~~
+
+# Second week
+
+Write a function firstOrLast(array) that takes in an array and returns either:
+- the first element if there is an even number of elements in the array
+- the last element if there is an odd number of elemetns in the array
+You can assume the array contains at least one element.
+Examples
+// console.log(firstOrLast([‘a’, ‘b’, ‘c’, ‘d’])) // => ‘a’
+// console.log(firstOrLast([‘Jenny’, ‘Mary’, ‘Mark’])) // => ‘Mark’
+2. Write a function mysticNumbers(max) that returns an array of numbers less than `max`.
+Each number should be either divisible by 4 or 6, BUT NOT BOTH. The numbers
+should be in reverse-sequential order.
+Examples:
+// console.log(mysticNumbers(25)) // => [ 20, 18, 16, 8, 6, 4 ]
+// console.log(mysticNumbers(14)) // => [ 8, 6, 4 ]
+3. https://leetcode.com/problems/count-the-number-of-consistent-strings/
+4. https://leetcode.com/problems/reverse-vowels-of-a-string/
+5. https://leetcode.com/problems/longest-substring-without-repeating-characters/description/ (편집됨) 
