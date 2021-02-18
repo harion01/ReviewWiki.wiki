@@ -125,3 +125,16 @@ if all characters in the string words are in the allowed.
 
 4. https://leetcode.com/problems/reverse-vowels-of-a-string/
 5. https://leetcode.com/problems/longest-substring-without-repeating-characters/description/ (편집됨) 
+Given a string s, find the length of the longest substring without repeating characters.
+~~~
+1. check each character of string
+
+	1.1. check substring have same character
+		//> if same, clear substring 
+		
+		-> remake substring with current value;
+			-> from next potision of previous same character to current character
+			
+	1.2. if there is no same character, append substring 
+		1.2.1. check maximum length & update
+~~~
