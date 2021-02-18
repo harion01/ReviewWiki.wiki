@@ -100,6 +100,24 @@ should be in reverse-sequential order.
 Examples:
 // console.log(mysticNumbers(25)) // => [ 20, 18, 16, 8, 6, 4 ]
 // console.log(mysticNumbers(14)) // => [ 8, 6, 4 ]
+
+
 3. https://leetcode.com/problems/count-the-number-of-consistent-strings/
+~~~
+String allowed -> distinct charaters
+ArrayList<String> words
+
+if all characters in the string words are in the allowed.
+-> consistance (일관적) 
+
+
+1. check each character of word is in allowed.
+	if all character is allowed, consistance. -> count++
+	
+2. loop for every word. 
+~~~
+
+
+
 4. https://leetcode.com/problems/reverse-vowels-of-a-string/
 5. https://leetcode.com/problems/longest-substring-without-repeating-characters/description/ (편집됨) 
