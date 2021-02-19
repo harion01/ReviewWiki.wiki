@@ -87,21 +87,32 @@ Given an array nums of distinct integers, return all the possible permutations. 
 
 # Second week
 
-Write a function firstOrLast(array) that takes in an array and returns either:
+1. Write a function firstOrLast(array) that takes in an array and returns either:
 - the first element if there is an even number of elements in the array
 - the last element if there is an odd number of elemetns in the array
 You can assume the array contains at least one element.
 Examples
 // console.log(firstOrLast([‘a’, ‘b’, ‘c’, ‘d’])) // => ‘a’
 // console.log(firstOrLast([‘Jenny’, ‘Mary’, ‘Mark’])) // => ‘Mark’
+
 2. Write a function mysticNumbers(max) that returns an array of numbers less than `max`.
 Each number should be either divisible by 4 or 6, BUT NOT BOTH. The numbers
 should be in reverse-sequential order.
 Examples:
 // console.log(mysticNumbers(25)) // => [ 20, 18, 16, 8, 6, 4 ]
 // console.log(mysticNumbers(14)) // => [ 8, 6, 4 ]
+~~~
+1. make numbers array from max-1 to 0
 
+2. for every number check the number is answer or not
+	1)devide by 4
+	2)devide by 6
+	-> if 1 or 2 is true, add number to answer. 
+	-> if 1 and 2 is true, skip number 
+	-> if 1 and 2 is true, skip number
 
+to reduce time complex , make number by multiplying 4 and 6 until value is less than mystic Number
+~~~
 3. https://leetcode.com/problems/count-the-number-of-consistent-strings/
 
 You are given a string allowed consisting of distinct characters and an array of strings words. A string is consistent if all characters in the string appear in the string allowed.
