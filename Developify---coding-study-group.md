@@ -94,7 +94,12 @@ You can assume the array contains at least one element.
 Examples
 // console.log(firstOrLast([‘a’, ‘b’, ‘c’, ‘d’])) // => ‘a’
 // console.log(firstOrLast([‘Jenny’, ‘Mary’, ‘Mark’])) // => ‘Mark’
-
+~~~
+1. check number of element in array
+2. divide by 2
+3. if there is remain, return array.get(0);
+    else return array.get(array.legnth());
+~~~
 2. Write a function mysticNumbers(max) that returns an array of numbers less than `max`.
 Each number should be either divisible by 4 or 6, BUT NOT BOTH. The numbers
 should be in reverse-sequential order.
