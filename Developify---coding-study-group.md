@@ -136,7 +136,7 @@ if all characters in the string words are in the allowed.
 	
 2. loop for every word. 
 ~~~
-src/main/java/Developify/CountNumberOfConsistent.java
+https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/CountNumberOfConsistent.java
 
 
 4. https://leetcode.com/problems/reverse-vowels-of-a-string/
@@ -154,4 +154,4 @@ Given a string s, find the length of the longest substring without repeating cha
 	1.2. if there is no same character, append substring 
 		1.2.1. check maximum length & update
 ~~~
-src/main/java/Developify/LongestSubstring.java
+https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/LongestSubstring.java
