@@ -1,5 +1,5 @@
 #2020.02
-## first week
+## 2020.02.06 ~ 2020.02.13
 
 1. The function should return true if the value exists in the collection when we search starting     from the starting index.    Do not use the built in Array.includes() function! (Optional)
 
@@ -85,7 +85,7 @@ Given an array nums of distinct integers, return all the possible permutations. 
 	> loop 
 ~~~
 
-# Second week
+# 2020.02.13 ~ 20
 
 1. Write a function firstOrLast(array) that takes in an array and returns either:
 - the first element if there is an even number of elements in the array
