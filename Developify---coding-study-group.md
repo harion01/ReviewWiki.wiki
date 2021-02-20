@@ -85,7 +85,7 @@ Given an array nums of distinct integers, return all the possible permutations. 
 	> loop 
 ~~~
 
-# 2020.02.13 ~ 20
+# 2020.02.13 ~ 2020.02.20
 
 1. Write a function firstOrLast(array) that takes in an array and returns either:
 - the first element if there is an even number of elements in the array
