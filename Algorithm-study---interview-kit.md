@@ -3,6 +3,26 @@
 
 ## Practice
 1. https://www.hackerrank.com/challenges/ctci-ransom-note/problem?h_l=interview&playlist_slugs%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D=dictionaries-hashmaps
+~~~
+1) The words in his note are case-sensitive 
+2) must use only whole words available in the magazine. 
+	-> cannot use substrings
+	-> cannot concatenation to create the words he needs.
+
+
+input : magazine / note	
+
+1. make hash map to save magazine word
+2. check every word in note 
+	
+	2.1 Same word in note / magazine case.
+		-> check number of same word.
+			-> key : word. value : count
+			-> saveWord : add word. value++
+			-> useWord: find word. value --
+			
+~~~
+https://github.com/harion01/ReviewWiki/blob/master/src/main/java/DailyCoding/HackerRank/RansomNote.java
 
 2. https://www.hackerrank.com/challenges/two-strings/problem?h_l=interview&playlist_slugs%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D=dictionaries-hashmaps
 
