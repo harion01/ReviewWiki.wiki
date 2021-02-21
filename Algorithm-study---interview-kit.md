@@ -20,9 +20,10 @@ input : magazine / note
 			-> key : word. value : count
 			-> saveWord : add word. value++
 			-> useWord: find word. value --
+
+https://github.com/harion01/ReviewWiki/blob/master/src/main/java/DailyCoding/HackerRank/RansomNote.java
 			
 ~~~
-https://github.com/harion01/ReviewWiki/blob/master/src/main/java/DailyCoding/HackerRank/RansomNote.java
 
 2. https://www.hackerrank.com/challenges/two-strings/problem?h_l=interview&playlist_slugs%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D=dictionaries-hashmaps
 
