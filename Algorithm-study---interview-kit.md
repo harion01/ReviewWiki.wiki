@@ -29,6 +29,17 @@ input : magazine / note
 			
 2. https://www.hackerrank.com/challenges/two-strings/problem?h_l=interview&playlist_slugs%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D=dictionaries-hashmaps
 
+code : https://github.com/harion01/ReviewWiki/blob/master/src/main/java/DailyCoding/HackerRank/TwoString.java
+~~~
+2 String. 
+check they share a common substring or not.
+substring can be one charater
+
+1. split string as a chractor
+2. compare each charactor of two string.
+	-> use for loop twice : O(n^2)
+	-> make one string as hash set and use it : O(n)
+~~~
 3. https://www.hackerrank.com/challenges/count-triplets-1/problem?h_l=interview&playlist_slugs%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D=dictionaries-hashmaps
 
 
