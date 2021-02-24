@@ -90,7 +90,21 @@ return the number of set
 	
 4) return 3.2
 ~~~
+reduce time complex:
+1) sort array 
+	-> we don't need fully sorted array. we just need max value for 3.1.1
+	
+2) make distinct hash map
+	-> while distinct array, we can get max value.
 
+3) check geo number -> reuse previous number and search result.
+	1. get initial first, second, third value (ratio^0, ratio^1, ratio^2)
+	2. check first, second, third value is contains in distinct map.
+	3. calculate next geo value. 
+		-> check next geo value is less than max value. if value is larger, break loop.
+	4. shift first, second, third value.
+		-> loop 1~4
+~~~
 # Sorting
 ## Theory
 
