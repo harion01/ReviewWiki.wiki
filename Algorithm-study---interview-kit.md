@@ -106,6 +106,11 @@ reduce time complex:
 	4. shift first, second, third value.
 		-> loop 1~4
 ~~~
+~~~
+Exception : 
+1) ratio 1 case 
+have to check count also.
+~~~
 # Sorting
 ## Theory
 
