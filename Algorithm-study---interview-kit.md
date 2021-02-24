@@ -90,6 +90,7 @@ return the number of set
 	
 4) return 3.2
 ~~~
+~~~
 reduce time complex:
 1) sort array 
 	-> we don't need fully sorted array. we just need max value for 3.1.1
