@@ -133,3 +133,13 @@ have to check count also.
 2. https://www.hackerrank.com/challenges/pairs/problem?h_l=interview&playlist_slugs%5B%5D%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D%5B%5D=search
 
 3. https://www.hackerrank.com/challenges/maximum-subarray-sum/problem?h_l=interview&playlist_slugs%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D=search
+
+# Math
+## Theory
+### permutation & combination 
+
+https://www.javatpoint.com/permutation-and-combination-in-java
+
+https://howtolivelikehuman.tistory.com/65
+
+https://www.youtube.com/watch?v=MjW10t9ppok
