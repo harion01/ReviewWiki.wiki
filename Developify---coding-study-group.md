@@ -175,11 +175,26 @@ https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/Long
 2. Write a function that accepts an array of numbers.
 The function should return the number of times a number is in order.
 A number is in order if it is less than the next number.
-// console.log(countInOrderNums([1, 2, 3, 4])); // => 3
-// console.log(countInOrderNums([3, 4, 4, 2, 3, 1])); // => 2
-// console.log(countInOrderNums([1])); // => 0
-// console.log(countInOrderNums([])); // => 0
-
+ // console.log(countInOrderNums([1, 2, 3, 4])); // => 3
+ // console.log(countInOrderNums([3, 4, 4, 2, 3, 1])); // => 2
+ // console.log(countInOrderNums([1])); // => 0
+ // console.log(countInOrderNums([])); // => 0
+~~~
+1. pick two element. arr.get(n), arr.get(n+1)
+2. if arr.get(n) +1 == arr.get(n+1)
+       -> total count ++
+~~~
 3.https://leetcode.com/problems/merge-two-sorted-lists/
+~~~
+Merge two list with one sorted list.
+1. select two item in each list
+-> first list with index n (0->last)
+-> second list with index k (0->last)
 
+2. compare n and k element value.
+-> lesser one placed to merged index
+-> increase index number of placed element. (to avoid duplicate compare)
+
+3. compare every element and make one merged list
+~~~
 4.https://leetcode.com/problems/search-in-a-binary-search-tree/ 
