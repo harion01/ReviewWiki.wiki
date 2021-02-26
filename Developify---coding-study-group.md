@@ -162,7 +162,9 @@ https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/Long
 1. Write a function that accepts a string as an argument.
  The function should return a string with first words capitalized.
  Solve this problem by modifying the array in place.
+
 // var str = ‘The coW weNt ovEr the moon’;
+
 // console.log(capitalizer(str)); // => ‘The Cow Went Over The Moon’
 ~~~
 1. split original str with white space (" ")
