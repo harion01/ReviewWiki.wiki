@@ -159,11 +159,18 @@ https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/Long
 
 #2020.02
 ## 2020.02.21 ~ 2020.02.27
-1.Write a function that accepts a string as an argument.
- The function should return a string with all words capitalized.
+1. Write a function that accepts a string as an argument.
+ The function should return a string with first words capitalized.
  Solve this problem by modifying the array in place.
 // var str = ‘The coW weNt ovEr the moon’;
 // console.log(capitalizer(str)); // => ‘The Cow Went Over The Moon’
+~~~
+1. split original str with white space (" ")
+2. convert each word 
+   -> loop every character
+   -> for first character, convert to capital word
+   -> for others, convert to small word
+~~~
 
 2. Write a function that accepts an array of numbers.
 The function should return the number of times a number is in order.
