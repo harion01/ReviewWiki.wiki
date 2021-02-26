@@ -155,3 +155,24 @@ Given a string s, find the length of the longest substring without repeating cha
 		1.2.1. check maximum length & update
 ~~~
 https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/LongestSubstring.java
+
+
+#2020.02
+## 2020.02.21 ~ 2020.02.27
+1.Write a function that accepts a string as an argument.
+ The function should return a string with all words capitalized.
+ Solve this problem by modifying the array in place.
+// var str = ‘The coW weNt ovEr the moon’;
+// console.log(capitalizer(str)); // => ‘The Cow Went Over The Moon’
+
+2. Write a function that accepts an array of numbers.
+The function should return the number of times a number is in order.
+A number is in order if it is less than the next number.
+// console.log(countInOrderNums([1, 2, 3, 4])); // => 3
+// console.log(countInOrderNums([3, 4, 4, 2, 3, 1])); // => 2
+// console.log(countInOrderNums([1])); // => 0
+// console.log(countInOrderNums([])); // => 0
+
+3.https://leetcode.com/problems/merge-two-sorted-lists/
+
+4.https://leetcode.com/problems/search-in-a-binary-search-tree/ 
