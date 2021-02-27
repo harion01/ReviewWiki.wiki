@@ -198,3 +198,11 @@ Merge two list with one sorted list.
 3. compare every element and make one merged list
 ~~~
 4.https://leetcode.com/problems/search-in-a-binary-search-tree/ 
+~~~
+find value and return root that node of binary tree
+
+1. check value and move node.
+1.1 if value is current node, return current node.
+1.2 if value is smaller than current node value, it must located in left child node.
+1.3 if value is larger than current node value,  it must located in right child node.
+~~~
