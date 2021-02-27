@@ -196,6 +196,11 @@ Merge two list with one sorted list.
 -> increase index number of placed element. (to avoid duplicate compare)
 
 3. compare every element and make one merged list
+
+edge case :
+one or both input list is null
+-> return other non-null list
+-> if both list is null, return null
 ~~~
 4.https://leetcode.com/problems/search-in-a-binary-search-tree/ 
 ~~~
