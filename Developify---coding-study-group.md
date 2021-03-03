@@ -247,6 +247,8 @@ isPalindrome(‘robert’); // false
 Given a non-empty, singly linked list with head node head, return a middle node of linked list.
 
 If there are two middle nodes, return the second middle node.
+
+https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/middleLinkedList.java
 ~~~
 1. Find end of linked list and count the number of node.
 2. calculate position =  (node/2 + node%2)
@@ -256,6 +258,8 @@ If there are two middle nodes, return the second middle node.
 4.https://leetcode.com/problems/palindrome-linked-list/
 
 Given a singly linked list, determine if it is a palindrome.
+
+https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/palindromeLinkedList.java
 ~~~
 1. iterate from start to end. count size of list.
 2. from start to middle, make word.
