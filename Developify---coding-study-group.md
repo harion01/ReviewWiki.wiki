@@ -217,8 +217,8 @@ find value and return root that node of binary tree
 1. this function takes in one parameter (a string) and returns an object with the keys being the letters and the values being the count of the letter.
 
 multipleLetterCount(“hello”); // {h:1, e: 1, l: 2, o:1}
-multipleLetterCount(“person”); // {p:1, e: 1, r: 1, s:1, o:1, n:1}
 
+multipleLetterCount(“person”); // {p:1, e: 1, r: 1, s:1, o:1, n:1}
 
 1-2. Write a function called vowelCount that accepts a string and returns an object with each key being the vowel and the value being the number of times the vowel occurs in the string (the order of keys in the object does not matter).
 
@@ -244,6 +244,28 @@ isPalindrome(‘robert’); // false
 
 3.https://leetcode.com/problems/middle-of-the-linked-list/
 
+Given a non-empty, singly linked list with head node head, return a middle node of linked list.
+
+If there are two middle nodes, return the second middle node.
+~~~
+1. Find end of linked list and count the number of node.
+2. calculate position =  (node/2 + node%2)
+3. return position node. 
+~~~
+
 4.https://leetcode.com/problems/palindrome-linked-list/
 
-5. (optional) https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/ (편집됨) 
+Given a singly linked list, determine if it is a palindrome.
+~~~
+1. iterate from start to end. count size of list.
+2. from start to middle, make word.
+3. from middle to end, make reversed word.
+4. compare 2,3 
+~~~
+5. https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/
+
+Given the root of a binary search tree, and an integer k, return the kth (1-indexed) smallest element in the tree.
+~~~
+1. traversal binary tree with post order. (left - right - middle )
+2. nth printed element is the answer.
+~~~
