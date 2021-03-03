@@ -124,7 +124,7 @@ reduce time complex:
 	-> 1번째, 2번째, 3번째의 item개수를 공유하므로 단순 곱셈으로 경우의 수를 구할 수 없음.
 	-> 특정 수에 동일한 값을 가지는 element 내에서  nCr을 구하는 case
 		-> nCr 수식 = n! / (n-r)!
-~~~
+
 Exception : 
 1) ratio 1 case 
 have to check count also.
