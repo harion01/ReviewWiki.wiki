@@ -211,3 +211,34 @@ find value and return root that node of binary tree
 1.2 if value is smaller than current node value, it must located in left child node.
 1.3 if value is larger than current node value,  it must located in right child node.
 ~~~
+
+#2020.03
+## 2020.03.01 ~ 2020.03.05
+1. this function takes in one parameter (a string) and returns an object with the keys being the letters and the values being the count of the letter.
+
+multipleLetterCount(“hello”); // {h:1, e: 1, l: 2, o:1}
+multipleLetterCount(“person”); // {p:1, e: 1, r: 1, s:1, o:1, n:1}
+
+
+1-2. Write a function called vowelCount that accepts a string and returns an object with each key being the vowel and the value being the number of times the vowel occurs in the string (the order of keys in the object does not matter).
+vowelCount(‘incredible’);
+ {i:2, e: 2}
+vowelCount(‘awesome’);
+ {a:1, e:2, o:1}
+
+1-3.Write a function called removeVowels that accepts a string and returns an array of each character that is not a vowel (y should not count as a vowel for this function).
+removeVowels(‘amazing’); // [“m”,“z”,“n”,“g”]
+removeVowels(‘fun’); // [“f”,“n”]
+removeVowels(‘silly’); // [“s”,“l”,“l”,“y”]
+
+2.A Palindrome is a word, phrase, number, or other sequence of characters which reads the same backward or forward. This function should take in one parameter and returns true or false if it is a palindrome. As a bonus, allow your function to ignore whitespace and capitalization so that isPalindrome
+// (‘a man a plan a canal Panama’) // returns true
+isPalindrome(‘testing’); // false
+isPalindrome(‘tacocat’); // true
+isPalindrome(‘hannah’); // true
+isPalindrome(‘robert’); // false
+
+
+//3.https://leetcode.com/problems/middle-of-the-linked-list/
+//4.https://leetcode.com/problems/palindrome-linked-list/
+//5 (optional) https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/ (편집됨) 
