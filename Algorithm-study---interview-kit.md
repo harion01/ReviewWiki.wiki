@@ -1,5 +1,7 @@
 # Dictionary and Hash
 ## Theory
+--Hash implementation
+--collision control
 
 ## Practice
 1. https://www.hackerrank.com/challenges/ctci-ransom-note/problem?h_l=interview&playlist_slugs%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D=dictionaries-hashmaps
@@ -131,7 +133,10 @@ have to check count also.
 ~~~
 # Sorting
 ## Theory
-
+--sort implementation
+--bubble sort
+--merge or quick sort
+ -> why time complex is different?
 ## Practice
 
 1. https://www.hackerrank.com/challenges/mark-and-toys/problem?h_l=interview&playlist_slugs%5B%5D%5B%5D=interview-preparation-kit&playlist_slugs%5B%5D%5B%5D=sorting
@@ -143,6 +148,9 @@ have to check count also.
 
 # Search
 ## Theory
+--linear search
+--binary search
+-> why time complex different?
 
 ## Practice
 
