@@ -273,5 +273,12 @@ Given the root of a binary search tree, and an integer k, return the kth (1-inde
 1. traversal binary tree with post order. (left - right - middle )
 2. nth printed element is the answer.
 
-//postorder로 순회 시 작은순->큰순 순차적으로 조회가 진행되지 않음.
+preorder :
+print value with left->right->root order
+
+3.1 count position
+ -> if k is smaller than cur value : count++, keep traversal tree
+ -> if k is same as cur value : count++, stop traversal tree
+ -> if k is larger than cur value : stop traversal tree
+
 ~~~
