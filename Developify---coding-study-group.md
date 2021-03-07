@@ -266,6 +266,16 @@ https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/pali
 3. from middle to end, make reversed word.
 4. compare 2,3 
 ~~~
+~~~
+Follow up: Could you do it in O(n) time and O(1) space?
+time complex O(n) : try to solve problem within one loop
+space complex O(1) : do not copy duplicate data
+
+1. iterate from start to end. count size of list. calculate middle of list.
+2. iterate from start to middle. 
+3. from middle to end, reverse link. make 2 linked list.
+4. compare two linked list.
+~~~
 5. https://leetcode.com/problems/kth-smallest-element-in-a-bst/description/
 
 Given the root of a binary search tree, and an integer k, return the kth (1-indexed) smallest element in the tree.
