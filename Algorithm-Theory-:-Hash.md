@@ -5,3 +5,5 @@ Hash
 ex) x%10 hash 함수를 사용하는 hash map 예제
 ![100](https://user-images.githubusercontent.com/9984967/110471658-bbd1f300-811f-11eb-8f3f-4ee5c153fe2e.png)
 
+
+https://www.geeksforgeeks.org/hashing-set-1-introduction/
