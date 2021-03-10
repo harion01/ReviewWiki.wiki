@@ -302,11 +302,13 @@ print value with left->right->root order
 *  console.log(minMaxKeyInObject({ 1: ‘Elie’, 4: ‘Matt’, 2: ‘Tim’ }));  [1, 4]
 
 
+
 2. Write a function called totalCaps, which accepts an array of strings and returns the total number of capitals in each of the strings. 
 *  Do not convert the array into a string.
 *  console.log(totalCaps([“AwesomE”, “ThIngs”, “hAppEning”, “HerE”])) // 8
 *  console.log(totalCaps([“Elie”, “Matt”, “Tim”])) // 3
 *  console.log(totalCaps([“hello”, “world”])) // 0
+
 
 
 3. Write a function called findGreaterNumbers which accepts an array and returns the number of times a number is followed by a larger number.
@@ -316,6 +318,7 @@ print value with left->right->root order
 * console.log(findGreaterNumbers([6,1,2,7])) // 4
 * console.log(findGreaterNumbers([5,4,3,2,1])) // 0
 * console.log(findGreaterNumbers([])) // 0
+
 
 
 4. https://leetcode.com/problems/remove-nth-node-from-end-of-list/description/ 
