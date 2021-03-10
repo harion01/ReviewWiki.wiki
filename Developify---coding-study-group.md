@@ -300,7 +300,11 @@ print value with left->right->root order
   The function should return an array with the following format: [lowestKey, highestKey]
   console.log(minMaxKeyInObject({ 2: ‘a’, 7: ‘b’, 1: ‘c’, 10: ‘d’, 4: ‘e’ }));  [1, 10]
   console.log(minMaxKeyInObject({ 1: ‘Elie’, 4: ‘Matt’, 2: ‘Tim’ }));  [1, 4]
-
+~~~
+1. check key value in object
+2. find min, max value of key
+3. make array and insert min, max
+~~~
 
 
 2. Write a function called totalCaps, which accepts an array of strings and returns the total number of capitals in each of the strings. 
@@ -308,7 +312,13 @@ print value with left->right->root order
   console.log(totalCaps([“AwesomE”, “ThIngs”, “hAppEning”, “HerE”])) // 8
   console.log(totalCaps([“Elie”, “Matt”, “Tim”])) // 3
   console.log(totalCaps([“hello”, “world”])) // 0
-
+~~~
+1. for each string in array, check number of capital.
+	1.1 check number of capital 
+		-> compare capital word and target word.
+		-> check askii number of character 
+2. return total number of capital letter
+~~~
 
 
 3. Write a function called findGreaterNumbers which accepts an array and returns the number of times a number is followed by a larger number.
@@ -318,6 +328,10 @@ print value with left->right->root order
  console.log(findGreaterNumbers([6,1,2,7])) // 4
  console.log(findGreaterNumbers([5,4,3,2,1])) // 0
  console.log(findGreaterNumbers([])) // 0
+~~~
+1. select one element in array. (loop)
+2. check remain elements which located next in selected element. (loop)
+~~~
 
 
 4. https://leetcode.com/problems/remove-nth-node-from-end-of-list/description/ 
