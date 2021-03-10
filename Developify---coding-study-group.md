@@ -297,11 +297,11 @@ print value with left->right->root order
 ## 2020.03.06 ~ 2020.03.13
 
 1. Write a function called minMaxKeyInObject that accepts an object with numeric keys.
-*The function should return an array with the following format: [lowestKey, highestKey]
- console.log(minMaxKeyInObject({ 2: ‘a’, 7: ‘b’, 1: ‘c’, 10: ‘d’, 4: ‘e’ }));
- [1, 10]
- console.log(minMaxKeyInObject({ 1: ‘Elie’, 4: ‘Matt’, 2: ‘Tim’ }));
- [1, 4]
+> The function should return an array with the following format: [lowestKey, highestKey]
+>  console.log(minMaxKeyInObject({ 2: ‘a’, 7: ‘b’, 1: ‘c’, 10: ‘d’, 4: ‘e’ }));
+>  [1, 10]
+>  console.log(minMaxKeyInObject({ 1: ‘Elie’, 4: ‘Matt’, 2: ‘Tim’ }));
+> [1, 4]
 
 
 2. Write a function called totalCaps, which accepts an array of strings and returns the total number of capitals in each of the strings. 
