@@ -297,28 +297,27 @@ print value with left->right->root order
 ## 2020.03.06 ~ 2020.03.13
 
 1. Write a function called minMaxKeyInObject that accepts an object with numeric keys.
-* The function should return an array with the following format: [lowestKey, highestKey]
-*  console.log(minMaxKeyInObject({ 2: ‘a’, 7: ‘b’, 1: ‘c’, 10: ‘d’, 4: ‘e’ }));  [1, 10]
-*  console.log(minMaxKeyInObject({ 1: ‘Elie’, 4: ‘Matt’, 2: ‘Tim’ }));  [1, 4]
+  The function should return an array with the following format: [lowestKey, highestKey]
+  console.log(minMaxKeyInObject({ 2: ‘a’, 7: ‘b’, 1: ‘c’, 10: ‘d’, 4: ‘e’ }));  [1, 10]
+  console.log(minMaxKeyInObject({ 1: ‘Elie’, 4: ‘Matt’, 2: ‘Tim’ }));  [1, 4]
 
 
 
 2. Write a function called totalCaps, which accepts an array of strings and returns the total number of capitals in each of the strings. 
-*  Do not convert the array into a string.
-*  console.log(totalCaps([“AwesomE”, “ThIngs”, “hAppEning”, “HerE”])) // 8
-*  console.log(totalCaps([“Elie”, “Matt”, “Tim”])) // 3
-*  console.log(totalCaps([“hello”, “world”])) // 0
+  Do not convert the array into a string.
+  console.log(totalCaps([“AwesomE”, “ThIngs”, “hAppEning”, “HerE”])) // 8
+  console.log(totalCaps([“Elie”, “Matt”, “Tim”])) // 3
+  console.log(totalCaps([“hello”, “world”])) // 0
 
 
 
 3. Write a function called findGreaterNumbers which accepts an array and returns the number of times a number is followed by a larger number.
-* Note that the numbers don’t need to be next to each other in the array.
-* Any pair where the second number comes later in the array and is also the larger number should count.
-* console.log(findGreaterNumbers([1,2,3])) // 3 (2 > 1, 3 > 2, and 3 > 1)
-* console.log(findGreaterNumbers([6,1,2,7])) // 4
-* console.log(findGreaterNumbers([5,4,3,2,1])) // 0
-* console.log(findGreaterNumbers([])) // 0
-
+ Note that the numbers don’t need to be next to each other in the array.
+ Any pair where the second number comes later in the array and is also the larger number should count.
+ console.log(findGreaterNumbers([1,2,3])) // 3 (2 > 1, 3 > 2, and 3 > 1)
+ console.log(findGreaterNumbers([6,1,2,7])) // 4
+ console.log(findGreaterNumbers([5,4,3,2,1])) // 0
+ console.log(findGreaterNumbers([])) // 0
 
 
 4. https://leetcode.com/problems/remove-nth-node-from-end-of-list/description/ 
