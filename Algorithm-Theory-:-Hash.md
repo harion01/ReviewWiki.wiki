@@ -5,14 +5,33 @@
 - element에 접근하기 위해 hash 함수가 적용 된 key값을 사용하는 map 구조. 
 - 데이터 검색 시간복잡도는 평균적으로 O(1), 최악의 경우 O(n)
 
+- Hash table : value에 해당되는 값이 저장되는 Array. 
+
 - Hash 함수 : key 값을 작은 사이즈의 integer로 변경한다. 전화번호부의 경우, 이름을 특정 integer로 변경 한다. 변경된 integer값은 hash table의 index로 사용된다.
 좋은 hash 함수는 계산이 효율적이며, key로 생성한 integer값이 고르게 분산 되어 hash table에 데이터가 고르게 저장된다.
 
-- Hash table : 
+- Collision Handling : hash 함수가 다수의 key에 대한 연산 수행 과정에서, 동일한 integer 결과 값이 나올 수 있다. 이 경우 새로 저장되는 값이 기존의 hash table의 값을 덮어 쓰게 되는데, 이를 collision이라 한다. collision을 제어하기 위한 대표적인 방법은 chaining과 open addressing이 있다.
 
-- hash 함수의 효율에 따라 mapping 효율이 결정 됨
+-- Chaining : hash table의 데이터 저장 공간을 linked list로 대체하는 기법. hash 함수로 동일한 index가 생성 될 경우, 해당 index의 linked list에 값을 추가한다.
+
+-- Open Addressing : 모든 value값을 hash table에 저장 함. hash 함수로 생성되는 index가 동일 할 경우, 저장 가능한 공간을 찾을 때 까지 index를 탐색한다.
 
 ex) x%10 hash 함수를 사용하는 hash map 예제
 ![100](https://user-images.githubusercontent.com/9984967/110471658-bbd1f300-811f-11eb-8f3f-4ee5c153fe2e.png)
 
+
+# Chaining
+- 동일 index가 생성 된 key value를 저장하기 위해서, 저장 공간을 linked list로 바꿈.
+
+## 장점 
+* 구현이 쉬움
+* hash table의 공간이 부족하지 않음(linked list에 계속 노드를 추가하면서 확장 가능)
+* hash 함수나 load factor에 대해 영향을 덜 받음
+* 보통 hash에 데이터가 얼마나 자주 입,출력 되는지 잘 모를 때 사용함
+
+## 단점
+* linked list에 데이터를 저장 할 경우, cache 효율이 동일 array에 저장된 데이터를 탐색하는 방식보다 좋지 않음. (linked list의 메모리 주소를 참조해서 cache 된 메모리 영역 외의 메모리를 참조 해야 한다.)
+* hash table의 일부분은 사용하지 않는 케이스가 발생 할 수 있다.
+* chain이 길어지면(동일 index를 계속 생성 할 경우) 데이터 검색의 시간복잡도가 O(n)에 가까워진다.
+* link를 생성하기 위해 추가적인 메모리를 사용한다.
 
