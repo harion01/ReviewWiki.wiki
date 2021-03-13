@@ -305,7 +305,7 @@ print value with left->right->root order
 2. find min, max value of key
 3. make array and insert min, max
 ~~~
-
+https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/minMaxKeyInObject.java
 
 2. Write a function called totalCaps, which accepts an array of strings and returns the total number of capitals in each of the strings. 
   Do not convert the array into a string.
@@ -319,7 +319,7 @@ print value with left->right->root order
 		-> check askii number of character 
 2. return total number of capital letter
 ~~~
-
+https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/totalCaps.java
 
 3. Write a function called findGreaterNumbers which accepts an array and returns the number of times a number is followed by a larger number.
  Note that the numbers don’t need to be next to each other in the array.
@@ -332,6 +332,11 @@ print value with left->right->root order
 1. select one element in array. (loop)
 2. check remain elements which located next in selected element. (loop)
 ~~~
-
+https://github.com/harion01/ReviewWiki/blob/master/src/main/java/Developify/findGreaterNumbers.java
 
 4. https://leetcode.com/problems/remove-nth-node-from-end-of-list/description/ 
+~~~
+1. from first to end, itrate and count list
+2. calculate nth node from last
+3. link n-1 th node to n+1 node
+~~~
