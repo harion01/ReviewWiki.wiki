@@ -65,7 +65,7 @@ delete : key를 delete로 마킹한다. insert는 delete된 공간에 입력 가
 |7|link를 위해 추가 공간 사용|추가 link를 사용하지 않음|
 
 
-#Load Factor
+# Load Factor
 
 * Hash에 Key(K), value(V)페어 를 입력할 때, 다음 단계를 거친다.
 1. K가 hash 함수에 의해 작은 integer로 변환 됨.
