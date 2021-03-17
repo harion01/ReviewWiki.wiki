@@ -28,7 +28,7 @@
   -> 구현에 따라 stable을 보장되게 바꿀 수 있다.
   
 
-|Algorithm||Worst|
+|Algorithm|Time complex (Worst)|
 |------|---|
 |Selection sort|O(n^2)|
 |Bubble sort|O(n^2)|
