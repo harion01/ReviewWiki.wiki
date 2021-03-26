@@ -145,3 +145,43 @@ If m == n, the time complexity becomes O(2n) which is O(n).
 > 알고리즘의 동작시간을 점근적으로 간단히 계산. 
 > https://www.programiz.com/dsa/master-theorem
 
+# 공간 복잡도 분석
+> 공간 복잡도는 알고리즘 수행과정 및 입력데이터를 수용하는데 필요한 메모리 용량을 측정하는것이다.  
+> 재귀호출에 필요한 스택공간은 모두 합산하여 계산한다.
+> 계산 과정에서 임시로 할당되고 소멸하는 메모리 공간은 복잡도 계산에 포함시키지 않는다.
+~~~
+int addSequence (int n){
+    int sum = 0;
+    for (int i = 0; i < n; i++){
+        sum+ = pairSum(i, i+1);
+    }
+    return sum;
+}
+
+int paiSem(int x, int y){
+    return x + y;
+}
+
+There will be roughly O(n) calls to pairSum. However, those 
+calls do not exist simultaneously on the call stack,
+so you only need O(1) space.
+~~~
+
+# Pseudo-polynomial
+> 입력데이터의 크기가 아니라 입력데이터의 숫자 값에 의해 시간 복잡도가 결정되는 알고리즘을 Pseudo-polynomial time 알고리즘이라 한다.  
+> 입력 데이터의 값이 아닌 크기에 의해 시간 복잡도가 결정되는 알고리즘은 polynomial time 알고리즘이라 한다.  
+
+## Pseudo-polynomial and NP-Completeness
+> 일부 NP-completeness 문제는 Pseudo-polynomial 해결책이 있다. Dynamic programming을 이용하면 0-1 knapsack 문제 등을 해결 할 수 있다.
+> 이렇게 Pseudo-polynomial time 알고리즘을 이용해 해결 가능한 NP-complete 문제를 weekly NP- complete라 한다.  
+
+# NP-Completeness
+http://nlp.chonbuk.ac.kr/AL/ch11.pdf   
+
+# 시간복잡도 계산 예제
+https://www.geeksforgeeks.org/a-time-complexity-question/   
+https://www.geeksforgeeks.org/time-complexity-of-building-a-heap/   
+https://www.geeksforgeeks.org/time-complexity-where-loop-variable-is-incremented-by-1-2-3-4/   
+https://www.geeksforgeeks.org/time-complexity-of-loop-with-powers/   
+https://www.geeksforgeeks.org/performance-of-loops-a-caching-question/   
+
