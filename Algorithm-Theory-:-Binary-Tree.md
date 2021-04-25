@@ -14,7 +14,7 @@ Binary tree : 모든 노드가 2개 이하의 child를 가진 tree 구조
 > 라우팅 알고리즘 사용 가능  
 > multi-stage decision making  
   
-#Binary tree 특징
+# Binary tree 특징
 ## Binary tree에서 Level 'n'의 최대 노드의 수는 2^n 이다.  
 > Binary tree는 한 개의 node가 최대 2개의 node를 가질 수 있다.  
 > root를 level 0이라 할 때, level 1의 node 개수는 2 = 2^1 , level 2의 node 개수는 4 = 2^2  
