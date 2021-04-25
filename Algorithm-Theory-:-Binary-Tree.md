@@ -1,6 +1,6 @@
 # Introduction
 Tree는 Array, linked list, stack, queue같은 선형 구조가 아닌 계층적 구조를 가진다.  
-<img width="213" alt="tree" src="https://user-images.githubusercontent.com/9984967/115985755-44312800-a5e8-11eb-963e-dd2ef07f2cf0.PNG">
+<img width="213" alt="tree" src="https://user-images.githubusercontent.com/9984967/115985755-44312800-a5e8-11eb-963e-dd2ef07f2cf0.PNG">  
 Node : Tree의 값 및 연결된 node의 링크 주소를 가진 element  
 Child : 특정 Node의 하위에 연결된 Node들을 해당 Node의 child node라 한다.  
 Parent : 특정 Node의 상위 Node를 parent node라 한다.  
