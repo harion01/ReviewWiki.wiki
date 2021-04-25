@@ -42,3 +42,26 @@ Binary tree : 모든 노드가 2개 이하의 child를 가진 tree 구조
 > So , L = 2 ^ (h)  
 >      T = 2 ^ (h) - 1  
 > Therefore L = T + 1  
+
+# Tree의 종류
+## Full binary tree
+> 모든 노드가 0혹은 2개의 child를 가지는 tree  
+<img width="203" alt="full_binary" src="https://user-images.githubusercontent.com/9984967/115988156-5c5a7480-a5f3-11eb-9420-bba10b0aa09b.PNG">  
+
+
+## complete binary tree
+> 마지막 leave를 제외한 모든 node가 child를 2개씩 가진 tree  
+<img width="173" alt="complete" src="https://user-images.githubusercontent.com/9984967/115988175-654b4600-a5f3-11eb-9351-083a34bb0ed5.PNG">  
+
+
+## perfect binary tree 
+> 마지막 leave가 모두 같은 level에 위치하고, leave를 제외한 모든 node가 child를 2개씩 가지는 tree  
+<img width="158" alt="perfect" src="https://user-images.githubusercontent.com/9984967/115988164-60869200-a5f3-11eb-8fbe-1574f3e2ca98.PNG">  
+
+
+## Balanced binary tree  
+> n이 노드의 개수일 때, tree의 높이가 O(logn)일 경우 balanced tree이다. AVL, red-black tree는 balanced tree를 유지하는 자료구조이다.  
+> Balanced tree는 insert / delete 시 O(logN)을 유지하므로 성능을 보장 할 수 있다.  
+
+## degenerate tree (stick)
+> leaf를 제외한 모든 node가 1개의 child만 가지는 tree. linked list와 동일한 성능을 가진다.  
