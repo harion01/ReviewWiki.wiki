@@ -103,37 +103,36 @@ Working Effectively with legacy code의 요약 및 번역.
 ## The legacy code changing algorithm
 ### 1) 변경점 확인
 - 코드에서 어느 부분을 수정해야 하는지 판단한다. 
- - Ch 16. I Don't understand the code Well enough to change it
- - Ch 17. My Application has no structure
+ > Ch 16. I Don't understand the code Well enough to change it
+ > Ch 17. My Application has no structure
 
 ### 2) 테스트 포인트 확인
 - 적절한 테스트 지점을 찾아야 한다.
- - Ch 11. I Need to make change. What methods should I test?
- - Ch 12. I Need to make many changes in one area. Do I have to break dependencies for all the classes involved?
+ > Ch 11. I Need to make change. What methods should I test?
+ > Ch 12. I Need to make many changes in one area. Do I have to break dependencies for all the classes involved?
 
 ### 3) dependancy 제거
-- 테스트를 위해 의존성을 제거해야 되는 경우들이 있다. 하지만 그렇게 할 수 없을때도 있다.
- - Ch 23. How Do I know that i'm not breaking anything?
+- 테스트를 위해 의존성을 제거해야 되는 경우들이 있다. 하지만 그렇게 할 수 없을 수 도 있다.
+ > Ch 23. How Do I know that i'm not breaking anything?
 
 - 테스트를 만들어보는데 도움을 주는 챕터들도 있다.
- - Ch 9. I can't get this class into a test harness
- - Ch 10. I can't run this method in a test harness
+ > Ch 9. I can't get this class into a test harness
+ > Ch 10. I can't run this method in a test harness
  
-- 의존성 문제는 큰 method에 대해 테스트를 쉽게 만들 수 없을때 생길 수 있다. 
- - Ch 22. I need to change a monster method and I can't write test for it.
+- 의존성 문제는 큰 method에 대해 테스트를 쉽게 만들 수 없을 때 생길 수 있다. 
+ > Ch 22. I need to change a monster method and I can't write test for it.
 
-- 의존성을 없앨 수 있지만, 테스트를 만드는게 너무 오래 걸릴 때
- - Ch 7. It takes forever to make a change
+- 의존성을 없앨 수 있지만, 테스트를 만드는 게 너무 오래 걸릴 때
+ > Ch 7. It takes forever to make a change
 
 ### 4) 테스트 코드 작성
 - 레거시 코드의 테스트 작성은 신규 코드와 다름
- - Ch 13. I need to make a change but I don't know what test to write. 
+ > Ch 13. I need to make a change but I don't know what test to write. 
 
 ### 5) 변경 및 리팩토링
 - TDD 테크닉
- - Ch 8. How Do I add a feature? 
- 
+ >  Ch 8. How Do I add a feature?  
 - 리팩토링 관련 
- - Ch 20. This class is too bing and I don't want it to get any bigger
- - Ch 22. I need to change a monster method and I can't write tests for it
- - Ch 21. I'm changing the same code all over the place 
+ > Ch 20. This class is too bing and I don't want it to get any bigger
+ > Ch 22. I need to change a monster method and I can't write tests for it
+ > Ch 21. I'm changing the same code all over the place 
