@@ -136,3 +136,33 @@ Working Effectively with legacy code의 요약 및 번역.
  > Ch 20. This class is too bing and I don't want it to get any bigger
  > Ch 22. I need to change a monster method and I can't write tests for it
  > Ch 21. I'm changing the same code all over the place 
+
+
+# Ch 3. Sensing and Separation
+
+Test code 작성 시 dependency 분리의 주된 원인은 아래와 같다.
+* Sensing : 메소드 내 특정 동작만 분리하여 테스트 할 수 없을 때 이 로직을 "인지" 할 수 있도록 변경  
+* Separation : 테스트 코드를 실행 할 수 있는 단위로 로직을 "분리" 
+
+## Faking collaborators
+
+특정 로직이 독립적으로 동작 할 수 있도록 Object를 생성해서 연동 
+* Sale
+sale 그림
+
+> 물건 판매 시 바코드 스캔 후 상품을 화면에 출력  
+> 내부의 Display api가 복잡하면 test code 작성이 어려움  
+
+* Sale communicating with a display class
+그림2
+
+> Display를 분리해서 api의 dependancy가 낮아짐
+
+* Sale with the display hierarchy 
+그림 3
+
+> Display를 interface로 변경  
+> 실제 동작 로직을 implement display로 변경  
+> Fake display도 implement display를 이용해서 연동 가능  
+> Display의 로직과 별개로 Sale이 Display를 호출하는 로직을 테스트 가능  
+
