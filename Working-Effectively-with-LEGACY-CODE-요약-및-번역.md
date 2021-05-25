@@ -146,9 +146,10 @@ Test code 작성 시 dependency 분리의 주된 원인은 아래와 같다.
 
 ## Faking collaborators
 
-특정 로직이 독립적으로 동작 할 수 있도록 Object를 생성해서 연동 
+특정 로직이 독립적으로 동작 할 수 있도록 Object를 생성해서 연동  
+
 * Sale
-sale 그림
+https://user-images.githubusercontent.com/9984967/119498764-ee939b00-bda0-11eb-8766-2350144fa600.PNG
 
 > 물건 판매 시 바코드 스캔 후 상품을 화면에 출력  
 > 내부의 Display api가 복잡하면 test code 작성이 어려움  
