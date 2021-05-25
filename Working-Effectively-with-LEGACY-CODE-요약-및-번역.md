@@ -171,3 +171,11 @@ Test code 작성 시 dependency 분리의 주된 원인은 아래와 같다.
 > Fake display도 implement display를 이용해서 연동 가능  
 > Display의 로직과 별개로 Sale이 Display를 호출하는 로직을 테스트 가능  
 
+### Mock object
+위 다이어그램의 FakeDisplay의 method는 크게 두 가지 기능이 있다  
+1) 테스트를 위한 데이터 제어  
+2) 기존 로직과 연동 
+
+그 외 예외 처리 및 Exception handling 이 가능한 공용 Object를 Mock object라 부른다.
+> Junit 등 테스트 framework에서는 다양한 환경에서 동작 가능한 mock object를 제공 한다.  
+
