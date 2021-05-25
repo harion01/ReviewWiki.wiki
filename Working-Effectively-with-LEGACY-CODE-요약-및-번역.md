@@ -148,19 +148,23 @@ Test code 작성 시 dependency 분리의 주된 원인은 아래와 같다.
 
 특정 로직이 독립적으로 동작 할 수 있도록 Object를 생성해서 연동  
 
-* Sale
-https://user-images.githubusercontent.com/9984967/119498764-ee939b00-bda0-11eb-8766-2350144fa600.PNG
+* Sale  
+
+<img width="128" alt="sale_orig" src="https://user-images.githubusercontent.com/9984967/119498764-ee939b00-bda0-11eb-8766-2350144fa600.PNG">
 
 > 물건 판매 시 바코드 스캔 후 상품을 화면에 출력  
 > 내부의 Display api가 복잡하면 test code 작성이 어려움  
 
-* Sale communicating with a display class
-그림2
+
+* Sale communicating with a display class   
+
+<img width="300" alt="sale_fake" src="https://user-images.githubusercontent.com/9984967/119498774-f18e8b80-bda0-11eb-9e5f-d18451d8afb8.PNG">
 
 > Display를 분리해서 api의 dependancy가 낮아짐
 
-* Sale with the display hierarchy 
-그림 3
+* Sale with the display hierarchy   
+
+<img width="311" alt="hierarchy" src="https://user-images.githubusercontent.com/9984967/119498786-f3f0e580-bda0-11eb-89d3-8ab69e7c3cf6.PNG">
 
 > Display를 interface로 변경  
 > 실제 동작 로직을 implement display로 변경  
