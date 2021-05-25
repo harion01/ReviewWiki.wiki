@@ -179,3 +179,4 @@ Test code 작성 시 dependency 분리의 주된 원인은 아래와 같다.
 그 외 예외 처리 및 Exception handling 이 가능한 공용 Object를 Mock object라 부른다.
 > Junit 등 테스트 framework에서는 다양한 환경에서 동작 가능한 mock object를 제공 한다.  
 
+Mock object는 만능이 아니며, 때로는 간단한 Fake object를 직접 구현 하는 방법이 더 쉬울 수 있다.  
