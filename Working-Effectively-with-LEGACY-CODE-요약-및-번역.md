@@ -246,6 +246,3 @@ Mock object는 만능이 아니며, 때로는 간단한 Fake object를 직접 �
 * 각 method를 override 하는 subClass를 생성. 컴파일 정상 동작 확인
 
 > Singleton object의 subclass를 mock으로 변경하여 test에 필요한 값만 넘겨주게 변경 가능
-
-
-* 의존성이 있는 method를 o
