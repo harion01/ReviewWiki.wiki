@@ -180,3 +180,72 @@ Test code 작성 시 dependency 분리의 주된 원인은 아래와 같다.
 > Junit 등 테스트 framework에서는 다양한 환경에서 동작 가능한 mock object를 제공 한다.  
 
 Mock object는 만능이 아니며, 때로는 간단한 Fake object를 직접 구현 하는 방법이 더 쉬울 수 있다.  
+
+
+# Ch9. I Can't Get This Class into a Test Harness
+-- 아래 문제점이 있을 때 참조하는 챕터
+* Test class의 object를 생성하기 어려움 (생성자 내부의 동작에 dependency가 존재)
+* 생성자가 동작하면 무언가 사이드 이펙트가 발생
+* 생성자 내부에서 무슨 동작이 이루어지는지 확인 해야 함
+
+> 일단 Test code를 작성 후 실행한다. 에러가 발생하면 에러 메세지를 보고 동작 할 때 까지 수정하면서 dependency를 파악한다.
+> assert 등으로 완벽한 코드를 작성하지 않아도, 컴파일이 가능하게 만들어가는 과정을 통해 코드 수정.
+
+
+## The Case of the Irritating Parameter 
+
+* Parameter로 다른 오브젝트나 미지의 변수등을 넘겨주는 case
+* 외부 시스템과 연동 혹은 config파일등이 필요한 경우
+
+> 특정 로직을 테스트 하기 위해 테스트 Server를 연동하면 테스트 환경의 제약을 받기 시작 함
+> 실제로 테스트 하고 싶은 영역은 test server와 무관 해도 test server의 상태에 영향 받음
+
+### Pass Null
+* 생성자에 전달하는 parameter가 복잡할 때, 모든 설정을 다 완료하지 않고 null을 입력
+* 특정 로직에서 사용하지 않는 parameter의 경우, null을 사용해서 동작하게 만들어도 테스트가 가능하다.
+* null 포인터를 reference로 참조 할 때, 언어에 따라 에러가 발생하지 않는 케이스를 조심 해야 함 (C / C++)
+
+### Extract interface
+* 외부와 dependency가 존재하는 로직을 추출해서, 해당 로직을 호출하는 method를 생성
+* interface를 사용하는 class 생성. intefrace 호출 test
+* 기존의 호출 로직을 interface를 이용하도록 refactoring
+* 컴파일 후 에러 수정
+> Test code에서는 interface에 mock object를 연결하여 외부와의 depenency를 끊을 수 있다.
+
+## The Case of the Hidden Dependency
+* 오브젝트의 생성자 내부에서 로직이 수행되어 새로운 object를 생성하는 case
+
+> 로직이 외부의 parameter value등을 이용해서 수행 될 경우, 오브젝트 생성 시 외부와 dependency가 생긴다.
+
+### Parameterize Constructor
+* 생성자에서 외부와 dependency가 존재하는 code를 확인
+* 해당 code를 복사
+* 생성자 내부의 기존 로직을 삭제하고, 기존 로직에서 생성하는 object나 자료구조를 외부에서 parameter로 입력 받도록 수정
+* Test code를 작성 할 때는 외부의 mock object를 parameter로 넘겨주는 방식으로 dependency를 제거 할 수 있음
+
+## The Case of the Construction BLOB
+* 내부에서 참조하는 변수 등이 많거나 하드코딩 된 경우 모든 데이터를 parameter로 입력 받기 어려움
+
+### Extract and Override Factory Method
+* 생성자에서 외부와 dependency가 존재하는 code를 확인
+* 해당 로직을 extract 하고, Factory pattern으로 호출하도록 refactoring
+* Test code를 작성 할 때는 fractory에서 mock object를 호출 해서 외부의 dependency를 제거 
+
+## The Case of the Irritating Global Dependency
+* code가 전역 변수를 참조하거나, singleton 등을 사용해 전역 변수를 참조하는 경우 : Test를 수행 할 때 마다 해당 객체에 값을 재 할당 해야 함
+
+### 실제 singletone이 필요한 case인지 확인 
+* Singleton 객체가 실제 시스템에 하나만 존재하는 object 구조인지 확인
+* 객체가 2개이상 존재하면 안되는 구조인지 확인
+* 2개 이상 생성 시 너무 많은 resource를 사용하는지 확인
+
+### SubClass and override method
+* dependency를 제거 할 대상 선택 (의존성 제거에 필요한 가장 작은 단위 선택)
+* 필요시 dependency 로직 등을 extract하여 method로 리팩토링
+* 각 method를 override 가능하게 변경(visibility 변경 등)
+* 각 method를 override 하는 subClass를 생성. 컴파일 정상 동작 확인
+
+> Singleton object의 subclass를 mock으로 변경하여 test에 필요한 값만 넘겨주게 변경 가능
+
+
+* 의존성이 있는 method를 o
