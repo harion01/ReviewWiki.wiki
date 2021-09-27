@@ -14,7 +14,8 @@ FTGO서비스는 하나의 War 파일로 구성된 모놀리스(일체형)로 �
 
 ## FTGO 모놀리스 아키텍처
 * 기존의 서비스중인 FTGO는 코어가 비즈니스 로직으로 구성된 Hexagonal architecture를 사용한다.
-<img width="300" alt="sale_fake" src="https://github.com/harion01/ReviewWiki/issues/2#issuecomment-927539450">
+<img width="547" alt="ftgo_legacy" src="https://user-images.githubusercontent.com/9984967/134849034-435c30e5-64eb-46c4-8fb7-37ba4f0da02f.PNG">
+
 
 
 
