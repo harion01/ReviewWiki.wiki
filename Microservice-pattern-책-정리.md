@@ -38,12 +38,13 @@ FTGO서비스는 하나의 War 파일로 구성된 모놀리스(일체형)로 �
 <img width="499" alt="microservice" src="https://user-images.githubusercontent.com/9984967/134855455-2254e2b1-8401-4908-b8c6-aa8d5805e128.PNG">
 
 * X축 확장 : 다중 인스턴스에 요청 분산  
-- 어플리케이션의 기능과 가용성 개선을 위해 인스턴스를 추가할 수 있는 구조
+- 어플리케이션의 가용성 개선을 위해 동일한 기능의 인스턴스를 추가할 수 있는 구조
 <img width="460" alt="x_extention" src="https://user-images.githubusercontent.com/9984967/134855661-ed296455-5cef-487e-a03c-0ac79f2c7f35.PNG">
 
 * Z축 확장 : 요청 속성 별 라우팅  
-- 애플리케이션 트래픽 및 데이터 볼륨 증가를 분산 처리 할 수 있는 구조
+- 애플리케이션 트래픽 및 데이터 볼륨 증가를 분산 처리위한 인스턴스 확장 가능 구조
 <img width="508" alt="z_extention" src="https://user-images.githubusercontent.com/9984967/134856217-9b898a1b-7cc5-43c7-834f-8261a60b047a.PNG">
 
-
-* Y축 확장
+* Y축 확장 : 기능에 따라 어플리케이션을 서비스로 분해  
+- 인스턴스 별 별개의 기능을 확장/추가 가능한 구조
+<img width="563" alt="y_extention" src="https://user-images.githubusercontent.com/9984967/134862619-ccbafd5f-590c-4f51-8ec6-d14d9683d5e5.PNG">
