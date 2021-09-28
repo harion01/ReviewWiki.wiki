@@ -95,4 +95,7 @@ FTGO서비스는 하나의 War 파일로 구성된 모놀리스(일체형)로 �
 * 도입 시기를 결정하기 어렵다  
 
 ## 마이크로서비스 아키텍처 패턴
-소프트웨어 
+마이크로 서비스 구현 시 고려해야 할 항목들은 아래 그림과 같다.
+
+<img width="689" alt="microservice_patterns" src="https://user-images.githubusercontent.com/9984967/135028160-ee7db4cc-ae0a-4eab-a3cf-34d9a5397a64.PNG">
+
