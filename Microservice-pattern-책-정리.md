@@ -99,3 +99,7 @@ FTGO서비스는 하나의 War 파일로 구성된 모놀리스(일체형)로 �
 
 <img width="689" alt="microservice_patterns" src="https://user-images.githubusercontent.com/9984967/135028160-ee7db4cc-ae0a-4eab-a3cf-34d9a5397a64.PNG">
 
+* Infrastructure pattern : 개발 영역 외 인프라 문제를 해결
+* Application infrastructure : 개발에 영향을 미치는 인프라 문제를 해결
+* Application pattern : 개발 과정에서 고려해야 될 문제를 해결
+
