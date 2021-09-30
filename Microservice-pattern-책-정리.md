@@ -158,4 +158,7 @@ FTGO서비스는 하나의 War 파일로 구성된 모놀리스(일체형)로 �
 
 ![architect_design](https://user-images.githubusercontent.com/9984967/135404709-6c2e17a4-508c-4054-9339-a20e9bd82cec.PNG)
 
+Step 1 : 어플리케이션 요건(기능)을 핵심 요청으로 추출  
+Step 2 : 서비스 분해 기준 결정  
+Step 3 : 서비스별 API 정의  
 
