@@ -156,3 +156,6 @@ FTGO서비스는 하나의 War 파일로 구성된 모놀리스(일체형)로 �
 
 ## 마이크로서비스 아키텍처 정의(설계)
 
+![architect_design](https://user-images.githubusercontent.com/9984967/135404709-6c2e17a4-508c-4054-9339-a20e9bd82cec.PNG)
+
+
