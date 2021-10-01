@@ -215,3 +215,11 @@ ex ) 주문하기의 커맨드
 * 비즈니스 능력과 서비스 매핑
 비즈니스 능력을 각 서비스에 매핑 한다. 능력과 서비스의 매핑은 정형화된 방법이 없으며, 주관적인 판단으로 이루어진다.  
 <img width="434" alt="business_service_mapping" src="https://user-images.githubusercontent.com/9984967/135572122-2d8681ee-c648-40a2-ab09-69ab72b01405.PNG">
+
+### 서비스 정의 : 하위 도메인 패턴별 분해
+DDD를 이용하여 도메인을 정의 후 이를 서비스와 매핑하여 분리한다.  
+DDD는 도메인을 구성하는 각 하위 도메인을 정의하고, 경계를 나눈다.  
+이렇게 나눠진 경계는 각 서비스를 구분하는 기준이 된다.  
+<img width="402" alt="ddd_service_mapping" src="https://user-images.githubusercontent.com/9984967/135573317-abdf42a2-c02f-4abe-8fde-9110d0d26f2e.PNG">
+
+### 분해 지침
