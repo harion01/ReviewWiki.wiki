@@ -214,3 +214,4 @@ ex ) 주문하기의 커맨드
 조직의 목표 , 구조, 비즈니스 프로세스를 분석해서 식별 한다.  
 * 비즈니스 능력과 서비스 매핑
 비즈니스 능력을 각 서비스에 매핑 한다. 능력과 서비스의 매핑은 정형화된 방법이 없으며, 주관적인 판단으로 이루어진다.  
+<img width="434" alt="business_service_mapping" src="https://user-images.githubusercontent.com/9984967/135572122-2d8681ee-c648-40a2-ab09-69ab72b01405.PNG">
