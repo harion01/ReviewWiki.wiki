@@ -258,10 +258,10 @@ FTGO 서비스의 경우 Order는 여러 서비스에 걸쳐서 사용되는 만
 배달 서비스 도메인  
 <img width="325" alt="order_delivery" src="https://user-images.githubusercontent.com/9984967/135583478-9c1ad988-721e-49da-b41a-445d6026ef5d.PNG">
 
-주방 서비스 도메인
+주방 서비스 도메인  
 <img width="319" alt="order_ktchin" src="https://user-images.githubusercontent.com/9984967/135583556-838a3d01-7b92-4a5f-aa92-444ca9f82186.PNG">
 
-주문 서비스 도메인
+주문 서비스 도메인  
 <img width="425" alt="order_order" src="https://user-images.githubusercontent.com/9984967/135583716-734a341a-6324-4f02-b8a4-712a1b1ae609.PNG">
 
 
