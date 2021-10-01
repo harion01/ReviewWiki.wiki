@@ -264,5 +264,16 @@ FTGO 서비스의 경우 Order는 여러 서비스에 걸쳐서 사용되는 만
 주문 서비스 도메인  
 <img width="425" alt="order_order" src="https://user-images.githubusercontent.com/9984967/135583716-734a341a-6324-4f02-b8a4-712a1b1ae609.PNG">
 
+### 서비스 API 정의
+시스템 작업(기능)과 서비스 후보의 목록화 이후, 각 서비스별 API를 정의한다. 우선 각각의 시스템 작업을 서비스로 매핑한 후, 그 시스템 작업을 구현하려면 어느 서비스가 서로 협동해야 할 지 파악해야 한다. 협동이 필요 할 경우 어느 서비스가 어느 API를 타 서비스에 제공해야 할 지 정한다. 
+
+* 시스템 작업을 서비스로 배정
+어느 서비스가 요청의 진입점인지 결정한다. 이후 시스템 작업의 성격에 따라 서비스에 매핑한다.  
+ex ) 
+<img width="333" alt="service_mapping" src="https://user-images.githubusercontent.com/9984967/135587620-3f434f34-93d8-4f5e-b8e5-87482ac467f2.PNG">
+
+* 서비스 간 협동 지원에 필요한 API 확정
+시스템 작업을 처리하기 위해서 필요한 서비스간의 협력관계를 파악하고, 필요한 API를 확정한다.
+<img width="437" alt="api_mapping" src="https://user-images.githubusercontent.com/9984967/135588385-f80f6af8-3856-4336-9dae-3198df9edba8.PNG">
 
 
