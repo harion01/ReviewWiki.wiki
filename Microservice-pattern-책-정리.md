@@ -239,8 +239,30 @@ DDD는 도메인을 구성하는 각 하위 도메인을 정의하고, 경계를
 
 ### 서비스 분해의 장애물
 * 네트워크 지연
+> 서비스 간 왕복 데이터 왕복 횟수가 증가하므로, 배치 API 혹은 통신 데이터 사이즈 경량화 등으로 네트워크 지연 시간을 줄인다.  
+
 * 동기 IPC로 인한 가용성 저하
+> 비동기 메세징을 이용해 강한 결함도를 제거하고 가용성을 높일 수 있다. 
+
 * 여러 서비스에 걸쳐 데이터 일관성 유지
+> 여러 서비스의 의 데이터를 업데이트 할 때, 메세징을 이용한 트랜잭션 관리(SAGA)를 적용한다.
+
 * 일관된 데이터 뷰 확보
+> 각 서비스에서 참조하는 DB의 데이터가 전체 어플리케이션에서 일관적일 수 있도록 해야 한다.  
+
 * 어플리케이션 곳곳에서 사용되는 만능 클래스
+FTGO 서비스의 경우 Order는 여러 서비스에 걸쳐서 사용되는 만능 클래스이다.
+<img width="422" alt="order_allinone" src="https://user-images.githubusercontent.com/9984967/135583236-197b46a9-fd32-42e2-b02f-e17f1baf83b8.PNG">
+
+이 경우 DDD를 적용하여 도메인을 분리하고, 각 도메인에서 사용하는 Order기능을 별도로 구현한다.  
+배달 서비스 도메인  
+<img width="325" alt="order_delivery" src="https://user-images.githubusercontent.com/9984967/135583478-9c1ad988-721e-49da-b41a-445d6026ef5d.PNG">
+
+주방 서비스 도메인
+<img width="319" alt="order_ktchin" src="https://user-images.githubusercontent.com/9984967/135583556-838a3d01-7b92-4a5f-aa92-444ca9f82186.PNG">
+
+주문 서비스 도메인
+<img width="425" alt="order_order" src="https://user-images.githubusercontent.com/9984967/135583716-734a341a-6324-4f02-b8a4-712a1b1ae609.PNG">
+
+
 
