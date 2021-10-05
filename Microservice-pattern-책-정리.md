@@ -103,6 +103,57 @@ FTGO서비스는 하나의 War 파일로 구성된 모놀리스(일체형)로 �
 * Application infrastructure : 개발에 영향을 미치는 인프라 문제를 해결
 * Application pattern : 개발 과정에서 고려해야 될 문제를 해결
 
+### 어플리케이션을 여러 서비스로 분해하는 패턴
+어플리케이션은 비즈니스의 능력 혹은 DDD 하위 도메인에 따라 서비스를 구분 할 수 있다.  
+<img width="362" alt="service_pattern" src="https://user-images.githubusercontent.com/9984967/135975292-f7ab0dda-5d09-48ba-b1b7-8fe7f12df10d.PNG">
+
+### 통신 패턴
+마이크로 서비스 아키텍처는 분산 시스템이기 때문에 서비스 및 외부 인프라와 어떻게 통신해야 할 지 고려해야 한다.  
+<img width="525" alt="communication_pattern" src="https://user-images.githubusercontent.com/9984967/135976564-6f0b249d-abc9-4720-a4a0-86e55354d8a5.PNG">
+* Transactional messaging : 비즈니스 데이터를 업데이트하는 DB 트랜잭션에 메세지를 송신하고 이벤트를 발행하는 행위를 어떻게 통합하는가?  
+* Communication style : 어떤 종류의 IPC통신을 사용하는가?  
+* Discovery : 서버 클라이언트는 HTTP등의 요청을 할 때 서비스 인스턴스의 IP주소를 어떻게 가져오는가?  
+* Reliability : 서비스 불능 시 서비스간 통신의 신뢰성은 어떻게 보장되는가?  
+* External API : 어플리케이션 클라이언트는 서비스와 어떻게 통신하는가?  
+
+### 트랜잭션 관리를 위한 데이터 일관성 패턴
+마이크로 서비스는 서비스마다 DB를 따로 가지는데, 이러한 구조에서 각 DB에 존재하는 데이터의 일관성을 보장해야 한다. 이러한 데이터 일관성을 위해 사가(SAGA)패턴을 사용한다.
+<img width="525" alt="SAGA_pattern" src="https://user-images.githubusercontent.com/9984967/135979495-e8ec6616-cf3a-4e95-b97e-239c7eaf5d01.PNG">
+
+### 데이터 쿼리 패턴
+서비스마다 별도의 DB를 사용 할 경우, 각 서비스가 소유한 데이터를 조인하는 쿼리의 경우 아래 두가지 패턴을 사용 할 수 있다.  
+<img width="398" alt="DBquery_pattern" src="https://user-images.githubusercontent.com/9984967/135981616-5573d795-baaa-4b99-9a72-57edc2c1fa2b.PNG">
+*API 조합 패턴 : 하나 이상의 서비스를 호출하고 결과데이터들을 조합한다.  
+*커맨드 쿼리 책임 분리(Command Query Responsibility Segregation) : 하나 이상의 데이터 레플리카를 유지해서 쿼리를 유지하는 방식
+
+### 서비스 배포 패턴 
+단일 서비스로 구성되지 않기 때문에 수동으로 패키지 배포하는데 한계가 있다. 
+<img width="521" alt="delivery_pattern" src="https://user-images.githubusercontent.com/9984967/135982626-1a1636b5-5904-4372-9e3a-190dfdf34bdb.PNG">
+
+### 관측성 패턴 : 어플리케이션 동작 파악
+분산된 서비스들의 상태를 확인하기 위해서는 아래와 같은 패턴/기능 들이 필요하다.  
+* 헬스 체크 API : 서비스의 가동 상태를 반환하는 기능  
+* 로그 수집 : 중앙 로깅 서버에 전체 서비스들의 동작을 출력하여 검색/경고 하는 기능
+* 분산 추적 : 각 외부 요청마다 ID를 부여하여 서비스들을 통과하는 과정을 추적  
+* 예외 추적 : 예외가 발생하면 예외 추적 서비스에 보고해서, 개발자가 이를 인지 할 수 있게 한다  
+* 어플리케이션 지표 : 카운터, 게이지 등의 지표를 측정하여 확인  
+* 감사 로깅 : 사용자의 작업 내역을 기록 한다  
+
+### 서비스 테스트 자동화 패턴 
+각 서비스의 테스트 외에도 여러개의 서비스가 조화롭게 작동하는지 확인해야 한다.  
+* consumer-driven contract test : 클라이언트가 의도한 대로 서비스가 동작하는지 확인
+* consumer-side contract test : 클라이언트와 서비스가 상호 통신 가능한지 확인
+* service component test : 각 서비스를 따로따로 테스트 
+
+### 보안 패턴 
+API에서 엑세스 토큰을 서비스에서 제공하고, 서비스는 토큰을 확인하는 인증 과정을 거친다.  
+
+
+
+
+
+
+
 
 # 2장 분해 전략
 마이크로 서비스를 구축하기 위해서는 어플리케이션을 기능에 따라 여러 서비스로 분해해야 한다. 마이크로서비스는 여러 개의 서비스로 이루어진 시스템을 구축하여 전체 어플리케이션의 관리성, 테스트성, 배포성을 높이는 아키텍처 스타일이다.
