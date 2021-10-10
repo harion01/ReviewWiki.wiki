@@ -464,6 +464,17 @@ HTTP 기반 통신 API. http method를 이용하여 서버의 리소스를 제�
 
 <img width="687" alt="sharded_channel" src="https://user-images.githubusercontent.com/9984967/136688630-341bb23f-a3a9-4c7f-9301-c040e38db462.PNG">
 
+### 중복 메세지 처리
+메세지 전송 실패 시 복구 로직에 의해 메세지를 여러 번 전달 할 수 있는데 이러한 중복 메세지를 처리하기 위한 기법  
+
+* 멱등한 메세지 핸들러 작성
+동일한 입력 값을 반복 호출해도 아무런 부수 효과가 없도록 메세지 핸들러를 작성한다.  
+
+* 메세지 추적과 중복 메세지 예외 처리
+메세지 ID등을 이용해서 메세지를 추적 가능하게 하고, 중복 메세지를 예외처리하여 전체 핸들러를 멱등하게 작성한다. (ex - DB 테이블에 메세지 ID를 저장하는 방식) 
+<img width="598" alt="idempotent_mesagging" src="https://user-images.githubusercontent.com/9984967/136689046-ff9a2cbb-81c8-4139-a862-1dd895d14afe.PNG">
+
+
 
 
 # 4장 트랜잭션 관리 : 사가
