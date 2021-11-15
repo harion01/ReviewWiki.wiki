@@ -520,8 +520,7 @@ RDBMS에서 테이블에 삽입된 메세지를 지속적으로 조회하여 메
 사가는 로컬 트랜잭션마다 변경에 대한 별도의 커밋을 수행하므로, 작업 취소 시 별도의 롤백이 필요하다.  
 
 ex ) 주문 생성 사가  
-![createOrder_sata](https://user-images.githubusercontent.com/9984967/141783217-2a6f8ebd-949f-457a-a818-51b058287c96.PNG)
-
+<img width="696" alt="createOrder_sata" src="https://user-images.githubusercontent.com/9984967/141783217-2a6f8ebd-949f-457a-a818-51b058287c96.PNG">
 
 
 
