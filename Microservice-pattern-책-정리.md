@@ -5,5 +5,10 @@
 영어 원문 책은 아래 링크에서 받을 수 있습니다.
 https://oiipdf.com/microservice-patterns
 
+[1장 모놀리식 지옥에서 벗어나라](https://github.com/harion01/ReviewWiki/wiki/Microservice-pattern---1%EC%9E%A5-%EB%AA%A8%EB%86%80%EB%A6%AC%EC%8B%9D-%EC%A7%80%EC%98%A5%EC%97%90%EC%84%9C-%EB%B2%97%EC%96%B4%EB%82%98%EB%9D%BC)
 
-https://github.com/harion01/ReviewWiki/wiki/Microservice-pattern---4%EC%9E%A5-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC-:-%EC%82%AC%EA%B0%80
+[2장 분해 전략](https://github.com/harion01/ReviewWiki/wiki/Microservice-pattern---2%EC%9E%A5-%EB%B6%84%ED%95%B4-%EC%A0%84%EB%9E%B5)
+
+[3장 프로세스 간 통신](https://github.com/harion01/ReviewWiki/wiki/Microservice-pattern---3%EC%9E%A5-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EA%B0%84-%ED%86%B5%EC%8B%A0)
+
+[4장 트랜잭션 관리 : 사가](https://github.com/harion01/ReviewWiki/wiki/Microservice-pattern---4%EC%9E%A5-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC-:-%EC%82%AC%EA%B0%80)
