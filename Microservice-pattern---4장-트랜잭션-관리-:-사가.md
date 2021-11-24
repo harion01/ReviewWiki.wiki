@@ -117,3 +117,13 @@ ex) 주문 생성 사가에서 각 참여자가 orderID를 상관관계 ID로 �
 6. 회계 서비스는 신용카드 승인됨 메세지를 응답  
 7. 사가 오케스트레이터는 티켓 승인 커맨드를 주방 서비스에 전송  
 8. 사가 오케스트레이터는 주문 승인 커맨드를 주민 서비스에 전송  
+
+
+### 사가 오케스트레이션 상태 기계(Finite-State Machine)로 모델링
+
+Finite-State Machine은 컴퓨터 프로그램과 전자 논리 회로를 설계하는데 쓰이는 수학적 모델이다.  
+
+사가를 모델링 할 때 상태 기계를 이용하면 사가의 단계를 가시화 할 수 있어 설계, 구현, 테스트에 많은 도움을 줄 수 있다.  
+
+<img width="696" alt="state_machine_for_saga" src="https://user-images.githubusercontent.com/9984967/143228019-e22deb9a-7c5d-48e2-95a1-e41596c56232.PNG">
+
