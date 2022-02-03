@@ -39,4 +39,4 @@ Clean architecture 책 정리
 
 - 원칙 위반 사례
 1) 우발적인 중복
-<img width="547" src="https://user-images.githubusercontent.com/9984967/152325781-e27d7ad1-1bd0-4ba1-95cf-a2d9ca37d411.PNG">
+<img width="300" src="https://user-images.githubusercontent.com/9984967/152325781-e27d7ad1-1bd0-4ba1-95cf-a2d9ca37d411.PNG">
