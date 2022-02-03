@@ -38,7 +38,7 @@ Clean architecture 책 정리
 > 단일 모듈은 하나의 액터에 대해서만 책임져야 한다.
 
 - 원칙 위반 사례
-<img width="300" src="https://user-images.githubusercontent.com/9984967/152325781-e27d7ad1-1bd0-4ba1-95cf-a2d9ca37d411.PNG">
+<img width="300" src="https://user-images.githubusercontent.com/9984967/152325781-e27d7ad1-1bd0-4ba1-95cf-a2d9ca37d411.PNG">   
 위 그림의 클래스는 calculatePay, reportHours, save세가지 메서드를 가지는데, 이들 세가지 메서드가 서로 다른 세명의 액터를 책임진다  
 
 > calculatePay : 회계팀에서 기능을 정의 - CFO 보고를 위해 사용  
@@ -47,8 +47,9 @@ Clean architecture 책 정리
 
 이러한 결합으로 인해 특정 팀에서 필요에 의해 작성한 메소드가 다른 팀의 기능에 영향을 줄 수 있다.  
 
-<img width="300" src="https://user-images.githubusercontent.com/9984967/152325820-fbd833dd-ea34-4cd7-9834-b01e5c8aa235.PNG">
+<img width="300" src="https://user-images.githubusercontent.com/9984967/152325820-fbd833dd-ea34-4cd7-9834-b01e5c8aa235.PNG">   
 개발자가 초과 근무 시간을 계산하기 위해 메소드를 작성하고, 코드 중복을 피하기 위해 해당 메소드를 공유 했다고 가정해보자   
+
 이후 초과 근무 시간 계산은 특정한 두개 팀 모두의 요구사항을 고려해야만 수정할 수 있게 된다   
 
 - 해결책
