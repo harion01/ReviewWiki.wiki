@@ -39,10 +39,14 @@ Clean architecture 책 정리
 
 - 원칙 위반 사례
 <img width="300" src="https://user-images.githubusercontent.com/9984967/152325781-e27d7ad1-1bd0-4ba1-95cf-a2d9ca37d411.PNG">
-위 그림의 클래스는 calculatePay, reportHours, save세가지 메서드를 가지는데, 이들 세가지 메서드가 서로 다른 세명의 액터를 책임진다 
+위 그림의 클래스는 calculatePay, reportHours, save세가지 메서드를 가지는데, 이들 세가지 메서드가 서로 다른 세명의 액터를 책임진다  
+
 > calculatePay : 회계팀에서 기능을 정의 - CFO 보고를 위해 사용  
+
 > reportHours : 인사팀에서 기능을 정의 - COO 보고를 위해 사용  
+
 > svae : 데이터베이스 관리자가 기능을 정의 - CTO 보고를 위해 사용  
+
 이러한 결합으로 인해 특정 팀에서 필요에 의해 작성한 메소드가 다른 팀의 기능에 영향을 줄 수 있다.  
 
 <img width="300" src="https://user-images.githubusercontent.com/9984967/152325820-fbd833dd-ea34-4cd7-9834-b01e5c8aa235.PNG">
