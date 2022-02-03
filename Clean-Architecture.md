@@ -20,8 +20,6 @@ Clean architecture 책 정리
 # 설계 원칙
 좋은 소프트웨어를 만들기 위해서는 좋은 아키텍처 정의를 기반으로 깔끔한 코드를 작성해야 한다. 아키텍처 정의의 좋은 원칙으로는 SOLID가 있다.  
 
-* Single Responsibility Principle
-> 각 소프트웨어 모듈은 하나의 기능만 담당해야 한다
 
 * Open-Closed Principle
 > 시스템의 행위를 변경 할 때, 기존의 코드를 수정하기보다 새로운 코드를 수정하는 방식이 되도록 설계 해야 한다
@@ -35,3 +33,10 @@ Clean architecture 책 정리
 * Dependency Inversion Principle
 > 고수준 정책을 구현하는 코드는 저수준 세부사항을 구현하는 코드에 의존해서는 안된다. 대신 세부사항이 정책에 의존해야 한다
 
+## 단일 책임 원칙 
+* Single Responsibility Principle
+> 단일 모듈은 하나의 액터에 대해서만 책임져야 한다.
+
+- 원칙 위반 사례
+1) 우발적인 중복
+<img width="547" src="https://user-images.githubusercontent.com/9984967/152325781-e27d7ad1-1bd0-4ba1-95cf-a2d9ca37d411.PNG">
