@@ -35,5 +35,3 @@ Clean architecture 책 정리
 * Dependency Inversion Principle
 > 고수준 정책을 구현하는 코드는 저수준 세부사항을 구현하는 코드에 의존해서는 안된다. 대신 세부사항이 정책에 의존해야 한다
 
-## 단일 책임 원칙 - SRP
-
