@@ -21,8 +21,6 @@ Clean architecture 책 정리
 좋은 소프트웨어를 만들기 위해서는 좋은 아키텍처 정의를 기반으로 깔끔한 코드를 작성해야 한다. 아키텍처 정의의 좋은 원칙으로는 SOLID가 있다.  
 
 
-* Open-Closed Principle
-> 시스템의 행위를 변경 할 때, 기존의 코드를 수정하기보다 새로운 코드를 수정하는 방식이 되도록 설계 해야 한다
 
 * Liskov Substitution Principle
 > 상호 대체 가능한 구성요소를 이용해 소프트웨어 시스템을 만들 수 있으려면, 구성요소들은 반드시 서로 치환 가능해야 한다
@@ -60,3 +58,15 @@ Clean architecture 책 정리
 <img width="300" src="https://user-images.githubusercontent.com/9984967/152328150-74f4e0b5-4c3f-429f-8c2a-b4d67a03a128.PNG">   
 
 위 그림은 Facade 패턴으로, EmployeeFacade는 요청을 각 액터를 담당하는 클래스로 전달하는 역할만 수행한다.  
+
+## 개방-폐쇄 원칙 
+* Open-Closed Principle
+> 시스템의 행위를 변경 할 때, 기존의 코드를 수정하기보다 새로운 코드를 추가하도록 설계 해야 한다    
+> 개체의 행위는 확장할 수 있어야 하지만, 이때 개체를 변경해서는 안된다   
+
+- 예시  
+재무재표를 웹 페이지로 보여주는 시스템에서, 기존의 문서 포맷과 다른 출력 기능을 추가해야 될 경우 OCP를 적용가능한 아키텍처를 구상한다    
+
+1) 서로 다른 목적으로 변경되는 요소를 적절하게 분리해서 설계한다(단일 책임 원칙- SRP 적용) 
+<img width="500" src="https://user-images.githubusercontent.com/9984967/152478527-7733081c-cddf-484c-96f7-6fa0854eb7af.PNG">   
+
