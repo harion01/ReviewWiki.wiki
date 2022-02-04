@@ -76,4 +76,4 @@ Clean architecture 책 정리
 
 2) 처리 과정을 클래스 단위로 분할하고, 클래스를 컴포넌트 단위로 구분한다.  
 
-<img width="500" src="hhttps://user-images.githubusercontent.com/9984967/152479555-3f1738e2-1d8d-4769-b238-76bb141eedb8.PNG">  
+<img width="500" src="https://user-images.githubusercontent.com/9984967/152479555-3f1738e2-1d8d-4769-b238-76bb141eedb8.PNG">  
