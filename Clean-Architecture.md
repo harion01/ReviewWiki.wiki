@@ -23,8 +23,6 @@ Clean architecture 책 정리
 
 
 
-* Interface Segregation Principle
-> 소프트웨어 설계자는 사용하지 않은 것에 의존하지 않아야 한다
 
 * Dependency Inversion Principle
 > 고수준 정책을 구현하는 코드는 저수준 세부사항을 구현하는 코드에 의존해서는 안된다. 대신 세부사항이 정책에 의존해야 한다
@@ -122,4 +120,21 @@ Clean architecture 책 정리
 
 **LSP를 아키텍처 수준까지 확장하지 않으면 하위 타입을 치환을 위해 별도의 매커니즘이 지속적으로 추가된다.**    
 
+## 인터페이스 분리 원칙
+* Interface Segregation Principle
+> 소프트웨어 설계자는 사용하지 않은 것에 의존하지 않아야 한다
 
+<img width="300" src="https://user-images.githubusercontent.com/9984967/152492903-913419f4-3d1e-412d-88ff-aab687b4e04e.PNG">     
+> 위 설계에서 User1은 op1, User2는 op2, User3은 op3을 사용한다고 가정한다   
+> 이 경우 op2의 코드가 변경되면 User1도 다시 컴파일 후 재배포해야 한다   
+
+<img width="300" src="https://user-images.githubusercontent.com/9984967/152493417-ea34cddd-3353-48c1-a6a1-8e06a3fc28d1.PNG">     
+> 위 설계는 각 오퍼레이션을 인터페이스로 분리했다   
+> 이 경우 OPS에서 변경이 발생해도, 필요한 User만 컴파일 하면 된다   
+
+<img width="300" src="https://user-images.githubusercontent.com/9984967/152493886-ccc2d407-e07b-40b8-85e2-a2a09b59293d.PNG">     
+> ISP는 언어 뿐만 아니라 아키텍처에도 영향을 준다   
+> S시스템이 F프레임워크를 사용하고, 개발자가 반드시 D데이터베이스를 사용하도록 작성하면, S->F->D 순으로 의존성이 생성된다   
+> 이경우 D의 기능 변화에 따라 S까지 재배포하는 경우가 발생한다    
+
+**불필요한 짐을 실은 무언가에 의존하면 이후 기능이 변경될 때 예상치 못한 문제가 발생한다**
