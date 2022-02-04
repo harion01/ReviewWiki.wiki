@@ -78,4 +78,26 @@ Clean architecture 책 정리
 
 <img width="800" src="https://user-images.githubusercontent.com/9984967/152479555-3f1738e2-1d8d-4769-b238-76bb141eedb8.PNG">  
 
->
+> 이중선으로 표시한 박스는 컴포넌트를 나타낸다. 각 컴포넌트는 같은 목적을 가지는 클래스들을 그룹화 한다   
+> 화살표는 코드의 의존성을 나타낸다. 닫힌 화살표는 구현 또는 상속, 열린 화살표는 사용을 나타낸다   
+> 모든 컴포넌트간의 의존성은 단방향으로만 이루어진다. A컴포넌트에서 발생한 변경으로부터 B 컴포넌트를 보호하려면, A가 B에 의존해야 한다  
+
+<img width="500" src="https://user-images.githubusercontent.com/9984967/152480762-35e9d116-c340-42fc-b699-e61795237391.PNG">    
+
+> 각 컴포넌트의 중요도에 따라 계층을 나눈다. 가장 상위계층인 Interactor는 다른 모든 컴포넌트들이 변경되도 영향을 받지 않는다  
+> Intoractor는 업무 정책을 포함하기 때문에, 위와같은 구조를 가진다. 실제로 회사 업무 정책은 주변 기기의 변화나 화면 출력 등으로 바뀌지 않는다   
+> View의 경우 가장 낮은 계층이다. 가장 많은 변화가 일어나는 기능들의 집합이다   
+
+* 아키텍트는 언제, 어떻게, 왜 기능이 발생하는지 분석하고 기능들을 컴포넌트의 계층구조로 조직화한다.   
+> 조직화된 컴포넌트를 통해 중요한 규칙들이 기능 변화로부터 보호 받을 수 있다  
+
+* 방향성 제어    
+> 인터페이스를 이용해서 의존성의 방향을 바꿀 수 있다   
+> FinancialDataGateway 인터페이스는 FinancialReportGenerator와 FinancialDataMapper사이에 위치해서 의존성을 역전 시킨다   
+> FinancialDataGateway가 없다면, 의존성이 Interactor 컴포넌트에서 Database 컴포넌트로 바로 향한다 - Interactor에서 DataMapper를 직접 호출해서 사용해야 한다.   
+> ScreenView, PrintView도 동일하게 인터페이스를 이용해서 의존성을 역전 시킨다   
+
+* 정보 은닉   
+> FinancialReportRequester는 방향성 제어와 다른 목적을 가진다 - FinancialReportController가 Interactor내부에 대해 너무 많이 알지 못하게 제어한다    
+> Controller에서 발생한 변경으로부터 Interactor를 보호하는것이 우선순위가 높지만, 반대의 경우에도 변경이 영향을 주지 않도록 하기 위해, 인터페이스를 사용해서 각 컴포넌트의 정보를 은닉 할 수 있다    
+
