@@ -68,5 +68,12 @@ Clean architecture 책 정리
 재무재표를 웹 페이지로 보여주는 시스템에서, 기존의 문서 포맷과 다른 출력 기능을 추가해야 될 경우 OCP를 적용가능한 아키텍처를 구상한다    
 
 1) 서로 다른 목적으로 변경되는 요소를 적절하게 분리해서 설계한다(단일 책임 원칙- SRP 적용) 
-<img width="500" src="https://user-images.githubusercontent.com/9984967/152478527-7733081c-cddf-484c-96f7-6fa0854eb7af.PNG">   
+<img width="500" src="https://user-images.githubusercontent.com/9984967/152478527-7733081c-cddf-484c-96f7-6fa0854eb7af.PNG">     
 
+> 보고서 생성이 데이터 계산과 출력 두개의 책임으로 분리되어있다   
+
+각 책임의 변경은 다른 책임에 영향을 주지 않도록 코드 의존성을 조직화 해야 되며,  행위가 확장 될 때 기존 기능의 변경이 발생하지 않아야 한다  
+
+2) 처리 과정을 클래스 단위로 분할하고, 클래스를 컴포넌트 단위로 구분한다.  
+
+<img width="500" src="hhttps://user-images.githubusercontent.com/9984967/152479555-3f1738e2-1d8d-4769-b238-76bb141eedb8.PNG
