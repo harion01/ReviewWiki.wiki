@@ -22,8 +22,6 @@ Clean architecture 책 정리
 
 
 
-* Liskov Substitution Principle
-> 상호 대체 가능한 구성요소를 이용해 소프트웨어 시스템을 만들 수 있으려면, 구성요소들은 반드시 서로 치환 가능해야 한다
 
 * Interface Segregation Principle
 > 소프트웨어 설계자는 사용하지 않은 것에 의존하지 않아야 한다
@@ -101,3 +99,8 @@ Clean architecture 책 정리
 > FinancialReportRequester는 방향성 제어와 다른 목적을 가진다 - FinancialReportController가 Interactor내부에 대해 너무 많이 알지 못하게 제어한다    
 > Controller에서 발생한 변경으로부터 Interactor를 보호하는것이 우선순위가 높지만, 반대의 경우에도 변경이 영향을 주지 않도록 하기 위해, 인터페이스를 사용해서 각 컴포넌트의 정보를 은닉 할 수 있다    
 
+## 리스코프 치환 원칙   
+* Liskov Substitution Principle
+> 상호 대체 가능한 구성요소를 이용해 소프트웨어 시스템을 만들 수 있으려면, 구성요소들은 반드시 서로 치환 가능해야 한다
+
+### 상속을 사용하도록 가이드하기  
