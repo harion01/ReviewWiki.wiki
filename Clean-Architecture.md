@@ -57,6 +57,8 @@ Clean architecture 책 정리
 
 위 그림은 Facade 패턴으로, EmployeeFacade는 요청을 각 액터를 담당하는 클래스로 전달하는 역할만 수행한다.  
 
+**단일 책임 원칙은 메서드와 클래스 수준의 원칙이지만, 컴포넌트나 아키텍처 수준까지 확장 가능하다**   
+
 ## 개방-폐쇄 원칙 
 * Open-Closed Principle
 > 시스템의 행위를 변경 할 때, 기존의 코드를 수정하기보다 새로운 코드를 추가하도록 설계 해야 한다    
@@ -99,8 +101,25 @@ Clean architecture 책 정리
 > FinancialReportRequester는 방향성 제어와 다른 목적을 가진다 - FinancialReportController가 Interactor내부에 대해 너무 많이 알지 못하게 제어한다    
 > Controller에서 발생한 변경으로부터 Interactor를 보호하는것이 우선순위가 높지만, 반대의 경우에도 변경이 영향을 주지 않도록 하기 위해, 인터페이스를 사용해서 각 컴포넌트의 정보를 은닉 할 수 있다    
 
+**OCP를 달성하기 위해 시스템을 컴포넌트 단위로 분리하고, 의존성 계층구조를 이용해 저수준의 변경으로부터 고수준 컴포넌트를 보호해야한다.**    
+
+
 ## 리스코프 치환 원칙   
 * Liskov Substitution Principle
 > 상호 대체 가능한 구성요소를 이용해 소프트웨어 시스템을 만들 수 있으려면, 구성요소들은 반드시 서로 치환 가능해야 한다
 
-### 상속을 사용하도록 가이드하기  
+### Good case : 상속을 사용하도록 가이드하기  
+<img width="300" src="https://user-images.githubusercontent.com/9984967/152489450-18205684-fde9-4a1b-a5e7-a931fe1bf379.PNG">    
+
+> 위 설계에서 Billing은 calcFee()메소드를 호출한다. License에는 Personal과 Business두가지 하위 타입이 존재하며 두 타입은 라이센스 비용 계산에 서로 다른 알고리즘을 사용한다    
+> Billing의 어플리케이션 행위는 License 하위 타입 중 무엇을 호출하는지 의존하지 않기 때문에 LSP를 준수한다    
+
+### Bad case : 정사각형/직사각형 문제
+<img width="300" src="https://user-images.githubusercontent.com/9984967/152490138-6aabda93-998a-4078-92f8-ace00df5d62e.PNG">     
+
+> 위 설계에서 Square는 Rectangle의 하위타입으로 적합하지 않다 - Square는 높이와 너비가 같이 변경되지만, Rectangle은 아니기 때문   
+> 위 구조에서는 Rectangle이 실제 하위타입인 Square인지 검색하는 IF문등을 User에 추가해야 한다 - User의 행위가 사용하는 하위 타입에 의존하므로 LSP를 준수 할 수 없게된다    
+
+** LSP를 아키텍처 수준까지 확장하지 않으면 하위 타입을 치환을 위해 별도의 매커니즘이 지속적으로 추가된다.**    
+
+
