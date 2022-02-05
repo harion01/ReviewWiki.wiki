@@ -99,13 +99,13 @@ Clean architecture 책 정리
 * Liskov Substitution Principle
 > 상호 대체 가능한 구성요소를 이용해 소프트웨어 시스템을 만들 수 있으려면, 구성요소들은 반드시 서로 치환 가능해야 한다
 
-### Good case : 상속을 사용하도록 가이드하기  
+**Good case : 상속을 사용하도록 가이드하기**
 <img width="300" src="https://user-images.githubusercontent.com/9984967/152489450-18205684-fde9-4a1b-a5e7-a931fe1bf379.PNG">    
 
 > 위 설계에서 Billing은 calcFee()메소드를 호출한다. License에는 Personal과 Business두가지 하위 타입이 존재하며 두 타입은 라이센스 비용 계산에 서로 다른 알고리즘을 사용한다    
 > Billing의 어플리케이션 행위는 License 하위 타입 중 무엇을 호출하는지 의존하지 않기 때문에 LSP를 준수한다    
 
-### Bad case : 정사각형/직사각형 문제
+**Bad case : 정사각형/직사각형 문제**
 <img width="300" src="https://user-images.githubusercontent.com/9984967/152490138-6aabda93-998a-4078-92f8-ace00df5d62e.PNG">     
 
 > 위 설계에서 Square는 Rectangle의 하위타입으로 적합하지 않다 - Square는 높이와 너비가 같이 변경되지만, Rectangle은 아니기 때문   
@@ -139,7 +139,7 @@ Clean architecture 책 정리
 * Dependency Inversion Principle
 > 고수준 정책을 구현하는 코드는 저수준 세부사항을 구현하는 코드에 의존해서는 안된다. 대신 세부사항이 정책에 의존해야 한다    
 
-### 안정된 추상화
+**안정된 추상화**
 추상 인터페이스를 이용하면 이를 상속한 구체적인 구현체를 필요에 의해 변경해도, 인터페이스를 사용하는 어플리케이션은 수정 할 필요가 없다   
 
 * 변동성이 클래스를 참조하지 말라 
@@ -151,7 +151,7 @@ Clean architecture 책 정리
 * 구체 함수를 오버라이드 하지 말라
 > 구체 함수를 오버라이드 하면, 함수가 지닌 의존성도 상속하게 된다. 오버라이드 할 대상 함수를 추상 함수로 선언하고, 필요로 하는 클래스에서 각자의 용도에 맞게 구현하는 방식을 사용하라   
 
-### 팩토리 
+**팩토리**
 추상 팩토리를 이용해서 객체 생성시 발생하는 의존성을 없앨 수 있다   
 <img width="300" src="https://user-images.githubusercontent.com/9984967/152629217-3cb20054-f296-467a-bb6d-3a3d6a445f02.PNG">      
 
