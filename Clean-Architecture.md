@@ -183,7 +183,7 @@ Clean architecture 책 정리
 특정 컴포넌트의 클래스가 다른 컴포넌트의 클래스를 사용하면 컴포넌트간에 의존성이 생긴다 - 하나의 변경으로 여러개의 컴포넌트를 재 배포 해야하는 상황이 발생 할 수 있다    
 
 * 컴포넌트 응집도에 대한 균형 다이어그램
-<img width="800" src="https://user-images.githubusercontent.com/9984967/152631400-9f81425c-dd2f-47e8-a811-7fe5d9688c9e.PNG">      
+<img width="500" src="https://user-images.githubusercontent.com/9984967/152631400-9f81425c-dd2f-47e8-a811-7fe5d9688c9e.PNG">      
 
 세 원칙은 서로 상충된다. REP와 CRP에만 중점을 두면, 사소한 변경이 생겼을 때 너무 많은 컴포넌트를 변경해야 한다.    
 반대로 CCP와 REP에 과도하게 집중하면 불필요한 릴리즈가 너무 빈번해진다.    
@@ -199,5 +199,5 @@ Clean architecture 책 정리
 * 순환 의존성 제거하기     
 개발 환경을 릴리즈 가능한 컴포넌트 단위로 분리하면, 개발자는 자신이 담당한 컴포넌트만 신경 쓰면 된다     
 컴포넌트 사이에 의존성이 생기면 이런 방식의 개발은 불가능해진다     
-<img width="800" src="https://user-images.githubusercontent.com/9984967/152632036-0184b65e-0813-4873-976a-78d2f3eaec05.PNG">      
+<img width="700" src="https://user-images.githubusercontent.com/9984967/152632036-0184b65e-0813-4873-976a-78d2f3eaec05.PNG">      
 
