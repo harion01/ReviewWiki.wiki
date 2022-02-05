@@ -227,4 +227,4 @@ Clean architecture 책 정리
 <img width="500" src="https://user-images.githubusercontent.com/9984967/152632623-72fe059c-924a-485d-8d87-5ce9326312c5.PNG">      
 > Entities에 추가된 새로운 기능을 분리해서 별도의 컴포넌트로 만들면, 의존성이 바뀌면서 순환이 끊어진다    
 
-
+# 아키텍처
