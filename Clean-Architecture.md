@@ -155,5 +155,12 @@ Clean architecture 책 정리
 추상 팩토리를 이용해서 객체 생성시 발생하는 의존성을 없앨 수 있다   
 <img width="300" src="https://user-images.githubusercontent.com/9984967/152629217-3cb20054-f296-467a-bb6d-3a3d6a445f02.PNG">      
 
+그림에서 Application은 Service를 통해서 구체적인 구현체의 기능을 사용하지만, 메소드 호출을 하려면 객체를 생성해야 한다    
+이때 ServiceFactory의 makeSvc를 이용해서 객체 생성 후 Service 타입으로 반환하면, Application은 객체의 변화에 상관없이 Service 인터페이스를 이용해서 기능을 사용 할 수 있다    
+
+> 곡선의 위쪽은 어플리케이션의 모든 규칙들을 가지는 추상적인 컴포넌트이다   
+> 곡선의 아래쪽은 업무 규칙을 이용해 실제 기능을 수행하는 구체적인 컴포넌트이다    
+> 제어의 흐름은 Application -> 인터페이스 -> 구체적인 기능 순으로 흐르지만, 의존성은 반대이다 - 이러한 역전 현상때문에 이 원칙의 이름이 "의존성 역전"이다   
+
 
 
