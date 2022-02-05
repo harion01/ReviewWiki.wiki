@@ -199,5 +199,32 @@ Clean architecture 책 정리
 * 순환 의존성 제거하기     
 개발 환경을 릴리즈 가능한 컴포넌트 단위로 분리하면, 개발자는 자신이 담당한 컴포넌트만 신경 쓰면 된다     
 컴포넌트 사이에 의존성이 생기면 이런 방식의 개발은 불가능해진다     
+
+**Good case**
 <img width="700" src="https://user-images.githubusercontent.com/9984967/152632036-0184b65e-0813-4873-976a-78d2f3eaec05.PNG">      
+> 위와 같은 구조에서 Main 컴포넌트는 새로 릴리즈 되더라도 다른 컴포넌트들의 변경이 전혀 필요 없다     
+> Presenters 컴포넌트가 변경되면, 의존성 화살표를 거꾸로 따라가서 View와 Main 컴포넌트만 확인하면 된다    
+> 시스템 전체를 릴리즈 할 경우, 릴리즈는 Entities -> Database / Interactors -> Presenters / View / Controllers / Authorizer -> Main 순으로 진행된다    
+
+**Bad case**
+<img width="700" src="https://user-images.githubusercontent.com/9984967/152632301-aba4ed71-a718-44db-af76-e34af581832b.PNG">      
+> Entities에 포함된 클래스가 Authorizer에 포함된 클래스 하나를 사용하도록 변경되었다고 가정하자    
+> Entities가 변경으로 인해 Database를 수정해야 한다    
+> 하지만 Entities는 Authorizer와 순환이 있으므로, Database 또한 Authorizer와의 호환을 고려해야 된다     
+> Authorizer는 Interactor에 의존한다. 이때문에 Database는 릴리즈하기 더욱 어려워진다     
+> Entities / Authorizer / Interactor는 순환으로 인해 하나의 거대한 컴포넌트처럼 관리해야 한다    
+
+* 순환 끊기
+컴포넌트에서 순환을 끊는 매커니즘은 다음 두가지가 있다.
+
+**1) 의존성 역전원칙을 적용**    
+<img width="500" src="https://user-images.githubusercontent.com/9984967/152632473-f6db11bc-7933-43de-ab28-43676930eb67.PNG">      
+> Entities에서 Authorizer를 직접 호출해서 사용하는 구조는 그림의 위와 같은 의존성을 가진다     
+> Enitties에 인터페이스를 만들고, Authorizer에서 이 인터페이스를 상속받으면, 그림의 아래와 같이 의존성을 역전 시킬 수 있다    
+> Entities와 Authorizer사이의 의존성이 역전되었으므로 순환은 끊어진다    
+
+**2) Entities와 Authorizer가 모두 의존하는 새로운 컴포넌트를 만든다**
+<img width="500" src="https://user-images.githubusercontent.com/9984967/152632623-72fe059c-924a-485d-8d87-5ce9326312c5.PNG">      
+> Entities에 추가된 새로운 기능을 분리해서 별도의 컴포넌트로 만들면, 의존성이 바뀌면서 순환이 끊어진다    
+
 
