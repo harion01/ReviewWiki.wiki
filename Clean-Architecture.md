@@ -303,7 +303,7 @@ ex) 데이터베이스, 쿼리, 스키마는 기술적인 세부사항이며 업
 결합은 너무 일찍 내려진 결정에 의해 발생 할 수 있는데, 프레임워크, 데이터베이스, 웹 서버, 유틸리티 등의 결정이 존재한다.      
 좋은 시스템 아키텍처는 이러한 결정을 가능한 한 최후의 순간에 내릴 수 있게 해주며, 결정에 따른 영향을 크지 않게 만든다.    
 
-# 어떻게 선을 그을까? 그리고 언제 그을까?    
+### 어떻게 선을 그을까? 그리고 언제 그을까?    
 > 관련이 있는 것과 없는 것 사이에 선을 긋는다.     
 
 ex) GUI는 업무 규칙과 관련이 없으므로, 이 둘 사이에는 반드시 선이 있어야 한다.    
@@ -313,7 +313,11 @@ ex) 데이터베이스는 업무 규칙과 관련이 없으므로, 이 둘 사�
 
 <img width="300" src="https://user-images.githubusercontent.com/9984967/154647893-9f545fda-056a-443a-9033-41089f39f8c3.PNG">      
     
+BusinessRules는 DatabaseInterface를 사용하여 데이터를 로드하고 저장한다.    
+DatabaseAccess는 DatabaseInterface를 구현하며, Database를 실제로 조작하는 일을 맡는다.    
+경계는 상속 관계를 횡단하면서 DatabaseInterface 바로 아래에 그어진다. 이 그림에서, DatabaseAccess에서 출발하는 두 화살표는 모두 바깥으로 향한다.  DatabaseAccess가 존재한다는 사실을 아는 클래스는 없다.    
 
+<img width="300" src="https://user-images.githubusercontent.com/9984967/154648913-dc3d0ac9-100e-4db0-bdca-4cc9afab2954.PNG">      
 
 
 
