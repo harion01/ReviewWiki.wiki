@@ -319,6 +319,11 @@ DatabaseAccess는 DatabaseInterface를 구현하며, Database를 실제로 조�
 
 <img width="300" src="https://user-images.githubusercontent.com/9984967/154648913-dc3d0ac9-100e-4db0-bdca-4cc9afab2954.PNG">      
 
+위 그림은 BusinessRule과 Database 컴포넌트간의 의존 관계를 나타낸다.    
+Database는 BusinessRules에 대해 알지만, BusinessRules를 Database를 알지 못한다. 이 선의 방향이 중요한데, BusinesRule은 Database가 변해도 문제가 되지 않지만, Database는 BusinessRule이 없이는 존재 할 수 없음을 의미한다.    
+이러한 설계를 구현하면 업무 로직을 수행하는데 있어서 데이터 베이스는 여러 제품을 선택할 수 있게 되며, 업무 규칙을 먼저 작성하고 테스트 할 수 있게 된다.    
+
+### 입력과 출력은?
 
 
 
