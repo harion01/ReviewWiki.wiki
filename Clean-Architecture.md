@@ -331,7 +331,10 @@ Database는 BusinessRules에 대해 알지만, BusinessRules를 Database를 알�
 
 > GUI는 업무 규칙을 표현하는 수단으로 사용되며, 컴포넌트 경계를 분할 할 수 있다   
 
+### 플로그인 아키텍처   
+데이터베이스와 GUI는 업무로직에 대해 동일한 경계 패턴을 가진다. 이러한 패터은 우리가 서드파티를 사용하는 관계와 동일하다    
 
+<img width="300" src="https://user-images.githubusercontent.com/9984967/160267798-cea39e1e-5399-456d-81b4-8a0ba6de5284.PNG">      
 
 
 
