@@ -329,7 +329,7 @@ Database는 BusinessRules에 대해 알지만, BusinessRules를 Database를 알�
 
 <img width="300" src="https://user-images.githubusercontent.com/9984967/160267592-f3c05d3f-e7d2-4198-b855-9c3ebd4dc0f3.PNG">      
 
-
+> GUI는 업무 규칙을 표현하는 수단으로 사용되며, 컴포넌트 경계를 분할 할 수 있다   
 
 
 
