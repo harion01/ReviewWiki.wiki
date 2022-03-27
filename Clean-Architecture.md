@@ -22,7 +22,7 @@ ex) 집을 설계하는 아키텍트
 다음 표는 익명의 회사에서 제공하는 데이터를 바탕으로 만들어졌다.    
 이 회사의 엔지니어링 직원 수 증가 추세는 꾸준이 증가했다. 이 차트만 보면 늘어난 매출로 인해 회사는 성장하고 꾸준히 직원을 추가로 고용해서 더욱 많은 성과를 내고 있는 것 처럼 보인다.    
 
-<img width="300" src="https://user-images.githubusercontent.com/9984967/160272849-490d65a3-1951-47f6-8f8d-ac6f415b3f21.PNG>   
+<img width="300" src="https://user-images.githubusercontent.com/9984967/160272849-490d65a3-1951-47f6-8f8d-ac6f415b3f21.PNG">   
 
 
 
