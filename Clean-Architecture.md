@@ -355,6 +355,6 @@ DB와 입출력을 플러그인 형태로 설계한다면, 이후 운영 환경�
 아키텍처에서 흔하게 보이는 경계 형태는 물리적으로 구분되지 않고 단일 프로세스에 함수와 데이터가 존재하는 단일체(monolith)형태가 있다    
 이러한 단일체 구조에서도 함수간의 관계를 통해 경계를 구분 할 수 있다 (이 책에서는 이를 소스 수준 분리 모르라 한다)    
 
-<img width="200" src="https://user-images.githubusercontent.com/9984967/160268868-a857170e-8cc4-4b80-9e60-7d9214a31ebe.PNG">      
+<img width="300" src="https://user-images.githubusercontent.com/9984967/160268868-a857170e-8cc4-4b80-9e60-7d9214a31ebe.PNG">      
 
 
